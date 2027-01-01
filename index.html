@@ -11,28 +11,30 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="image_d26909fc (6).jpg">
 <link rel="icon" type="image/jpeg" href="image_d26909fc (6).jpg">
-
 <style>
   :root { --primary: #1d4ed8; --navy-top: #234696; --navy-bot: #081229; --bg: #f1f5f9; --card: #ffffff; --text: #1e293b; }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Microsoft YaHei", sans-serif; }
   body { background: var(--bg); color: var(--text); padding-bottom: 35px; }
-  header { background: linear-gradient(135deg, var(--navy-top), var(--navy-bot)); color: #fff; padding: 12px 14px 14px; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 10px rgba(8,18,41,0.2); }
-  .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
-  .brand-header { display: flex; align-items: center; gap: 9px; }
-  .app-logo { width: 32px; height: 32px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #1e3a8a; }
-  header h1 { font-size: 1.05rem; font-weight: 700; white-space: nowrap; }
-  .lang-switch { display: flex; background: rgba(255,255,255,0.15); border-radius: 14px; padding: 2px; gap: 2px; flex-shrink: 0; }
-  .lang-btn { background: transparent; border: none; color: rgba(255,255,255,0.8); font-size: 0.74rem; padding: 4px 8px; border-radius: 12px; cursor: pointer; font-weight: 600; }
-  .lang-btn.active { background: #ffffff; color: var(--navy-bot); }
-  .search-box { width: 100%; padding: 9px 14px; border: none; border-radius: 20px; font-size: 0.92rem; outline: none; }
-  .tabs, .districts { display: flex; overflow-x: auto; gap: 7px; padding: 9px 14px; background: #fff; border-bottom: 1px solid #e2e8f0; scrollbar-width: none; }
+  header { background: linear-gradient(135deg, var(--navy-top), var(--navy-bot)); color: #fff; padding: 10px 12px 12px; position: sticky; top: 0; z-index: 20; box-shadow: 0 2px 10px rgba(8,18,41,0.2); }
+  .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 8px; }
+  .brand-header { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .app-logo { width: 28px; height: 28px; border-radius: 7px; object-fit: cover; flex-shrink: 0; }
+  header h1 { font-size: 0.98rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .controls-right { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+  .pill-group { display: flex; background: rgba(255,255,255,0.16); border-radius: 14px; padding: 2px; gap: 2px; }
+  .pill-btn { background: transparent; border: none; color: rgba(255,255,255,0.85); font-size: 0.72rem; padding: 4px 7px; border-radius: 12px; cursor: pointer; font-weight: 700; }
+  .pill-btn.active { background: #ffffff; color: var(--navy-bot); }
+  .user-btn { background: rgba(255,255,255,0.2); border: none; color: #fff; font-size: 0.72rem; padding: 4px 8px; border-radius: 12px; cursor: pointer; font-weight: 600; max-width: 72px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .search-box { width: 100%; padding: 8px 14px; border: none; border-radius: 20px; font-size: 0.9rem; outline: none; }
+  .tabs, .districts { display: flex; overflow-x: auto; gap: 6px; padding: 8px 12px; background: #fff; border-bottom: 1px solid #e2e8f0; scrollbar-width: none; }
   .tabs::-webkit-scrollbar, .districts::-webkit-scrollbar { display: none; }
-  .btn { padding: 5px 13px; border-radius: 16px; border: 1px solid #cbd5e1; background: #fff; font-size: 0.84rem; white-space: nowrap; cursor: pointer; }
+  .btn { padding: 5px 12px; border-radius: 16px; border: 1px solid #cbd5e1; background: #fff; font-size: 0.82rem; white-space: nowrap; cursor: pointer; }
   .btn.active { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: bold; }
+  .btn.fav-tab.active { background: #e11d48; border-color: #e11d48; }
   .districts .btn.active { background: var(--navy-bot); border-color: var(--navy-bot); }
-  .status-bar { padding: 8px 14px 0; font-size: 0.78rem; color: #64748b; display: flex; justify-content: space-between; }
-  .container { padding: 10px 14px; display: flex; flex-direction: column; gap: 11px; }
-  .card { background: var(--card); border-radius: 10px; padding: 13px 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); border-left: 4px solid var(--primary); }
+  .status-bar { padding: 7px 14px 0; font-size: 0.76rem; color: #64748b; display: flex; justify-content: space-between; }
+  .container.mode-a { padding: 10px 14px; display: flex; flex-direction: column; gap: 11px; }
+  .mode-a .card { background: var(--card); border-radius: 10px; padding: 13px 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); border-left: 4px solid var(--primary); }
   .tag-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.74rem; margin-bottom: 7px; gap: 6px; }
   .left-tags { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
   .cat-tag { background: #dbeafe; color: #1e40af; padding: 2px 7px; border-radius: 4px; font-weight: bold; }
@@ -43,37 +45,62 @@
   .card p { font-size: 0.85rem; color: #475569; line-height: 1.45; margin-bottom: 10px; }
   .source-info { font-size: 0.74rem; color: #64748b; margin-bottom: 8px; }
   .footer-row { display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed #e2e8f0; padding-top: 8px; gap: 8px; }
-  .action-group { display: flex; gap: 6px; }
-  .go-btn { background: var(--primary); color: #fff; text-decoration: none; padding: 5px 12px; border-radius: 6px; font-size: 0.8rem; font-weight: bold; }
-  .copy-btn { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 5px 10px; border-radius: 6px; color: #334155; cursor: pointer; font-size: 0.8rem; }
-  .empty { text-align: center; color: #64748b; padding: 40px 0; }
+  .action-group { display: flex; gap: 6px; align-items: center; }
+  .heart-btn { background: #f8fafc; border: 1px solid #cbd5e1; padding: 4px 9px; border-radius: 6px; font-size: 0.9rem; cursor: pointer; }
+  .heart-btn.liked { background: #ffe4e6; border-color: #fda4af; }
+  .go-btn { background: var(--primary); color: #fff; text-decoration: none; padding: 5px 11px; border-radius: 6px; font-size: 0.8rem; font-weight: bold; }
+  .copy-btn { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 5px 9px; border-radius: 6px; color: #334155; cursor: pointer; font-size: 0.8rem; }
+  body.in-mode-b { padding-bottom: 0; overflow: hidden; }
+  .container.mode-b { height: calc(100vh - 165px); overflow-y: scroll; scroll-snap-type: y mandatory; padding: 0; background: #050b18; }
+  .mode-b .reel-card { height: calc(100vh - 165px); scroll-snap-align: start; scroll-snap-stop: always; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px 72px 26px 18px; color: #fff; background: radial-gradient(circle at top right, #1e3a8a, #081229 70%); overflow: hidden; }
+  .reel-bg-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.32; z-index: 0; }
+  .reel-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(5,11,24,0.96) 25%, rgba(5,11,24,0.35) 75%, rgba(5,11,24,0.6)); z-index: 1; }
+  .reel-content { position: relative; z-index: 2; }
+  .reel-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .reel-badge { background: rgba(37,99,235,0.85); color: #fff; padding: 3px 9px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; }
+  .reel-badge.dark { background: rgba(255,255,255,0.18); }
+  .reel-title { font-size: 1.32rem; font-weight: 800; line-height: 1.38; margin-bottom: 10px; }
+  .reel-desc { font-size: 0.92rem; line-height: 1.5; color: rgba(255,255,255,0.85); margin-bottom: 12px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .reel-meta { font-size: 0.78rem; color: rgba(255,255,255,0.65); margin-bottom: 14px; }
+  .reel-cta { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 22px; font-weight: 700; font-size: 0.9rem; }
+  .reel-sidebar { position: absolute; right: 12px; bottom: 32px; z-index: 3; display: flex; flex-direction: column; gap: 18px; align-items: center; }
+  .reel-action { display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: none; color: #fff; cursor: pointer; text-decoration: none; }
+  .reel-circle { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,0.16); display: flex; align-items: center; justify-content: center; font-size: 1.35rem; }
+  .reel-circle.liked { background: rgba(225,29,72,0.9); }
+  .reel-action span { font-size: 0.72rem; font-weight: 600; }
+  .empty { text-align: center; color: #64748b; padding: 50px 20px; }
 </style>
 </head>
 <body>
-
 <header>
   <div class="top-bar">
     <div class="brand-header">
       <img class="app-logo" src="image_d26909fc (6).jpg" alt="logo">
-      <h1 id="siteTitle">生活著數・情報聚合站</h1>
+      <h1 id="siteTitle">生活著數・情報聚合</h1>
     </div>
-    <div class="lang-switch" id="langSwitch">
-      <button class="lang-btn active" data-lang="zh-HK">繁</button>
-      <button class="lang-btn" data-lang="zh-CN">简</button>
-      <button class="lang-btn" data-lang="en">EN</button>
+    <div class="controls-right">
+      <button class="user-btn" id="userBtn" onclick="switchAccount()">👤 預設賬戶</button>
+      <div class="pill-group" id="modeSwitch">
+        <button class="pill-btn active" data-mode="a">版面A</button>
+        <button class="pill-btn" data-mode="b">版面B</button>
+      </div>
+      <div class="pill-group" id="langSwitch">
+        <button class="pill-btn active" data-lang="zh-HK">繁</button>
+        <button class="pill-btn" data-lang="zh-CN">简</button>
+        <button class="pill-btn" data-lang="en">EN</button>
+      </div>
     </div>
   </div>
   <input type="text" id="searchInput" class="search-box" placeholder="搜尋商戶、美食、遊戲或關鍵字...">
 </header>
-
 <div class="tabs" id="catTabs">
   <button class="btn active" data-cat="all" id="tab-all">全部情報</button>
+  <button class="btn fav-tab" data-cat="fav" id="tab-fav">❤️ 我的最愛</button>
   <button class="btn" data-cat="food" id="tab-food">美食超市</button>
   <button class="btn" data-cat="deal" id="tab-deal">生活購物</button>
   <button class="btn" data-cat="activity" id="tab-activity">精選活動</button>
   <button class="btn" data-cat="game" id="tab-game">電玩遊戲</button>
 </div>
-
 <div class="districts" id="distTabs">
   <button class="btn active" data-dist="all" id="dist-all">全部地區</button>
   <button class="btn" data-dist="全港通用" id="dist-hk">全港通用</button>
@@ -82,61 +109,97 @@
   <button class="btn" data-dist="新界" id="dist-nt">新界區</button>
   <button class="btn" data-dist="線上" id="dist-on">線上平台</button>
 </div>
-
 <div class="status-bar">
   <span id="countText">載入中...</span>
   <span id="hintText">點擊標題或按鈕直達原網頁</span>
 </div>
-
-<div class="container" id="list"><div class="empty">正在載入最新情報...</div></div>
+<div class="container mode-a" id="list"><div class="empty">正在載入最新情報...</div></div>
 <script>
 const i18n = {
   "zh-HK": {
-    title: "生活著數・情報聚合站",
+    title: "生活著數・情報聚合",
     search: "搜尋商戶、美食、遊戲或關鍵字...",
-    cats: { all: "全部情報", food: "美食超市", deal: "生活購物", activity: "精選活動", game: "電玩遊戲" },
+    cats: { all: "全部情報", fav: "❤️ 我的最愛", food: "美食超市", deal: "生活購物", activity: "精選活動", game: "電玩遊戲" },
     dists: { all: "全部地區", "全港通用": "全港通用", "九龍": "九龍區", "港島": "港島區", "新界": "新界區", "線上": "線上平台" },
-    hint: "點擊標題或按鈕直達原網頁",
+    hintA: "點擊標題或按鈕直達原網頁",
+    hintB: "手指向上輕推切換下一條",
     count: n => `共 ${n} 條有效情報`,
     source: "來源：",
     expire: "保留至過期：",
-    copy: "複製連結",
+    copy: "複製",
     copied: "已複製連結！",
     go: "查看原文 →",
-    empty: "暫無符合條件的情報"
+    empty: "暫無符合條件的情報",
+    emptyFav: "還沒有收藏任何優惠，點擊卡片上的 ❤️ 即可加入（過期自動清除）",
+    favBtn: "收藏",
+    shareBtn: "分享",
+    openBtn: "詳情"
   },
   "zh-CN": {
-    title: "生活优惠・情报聚合站",
+    title: "生活优惠・情报聚合",
     search: "搜索商户、美食、游戏或关键字...",
-    cats: { all: "全部情报", food: "美食超市", deal: "生活购物", activity: "精选活动", game: "电玩游戏" },
+    cats: { all: "全部情报", fav: "❤️ 我的最爱", food: "美食超市", deal: "生活购物", activity: "精选活动", game: "电玩游戏" },
     dists: { all: "全部地区", "全港通用": "全港通用", "九龍": "九龙区", "港島": "港岛区", "新界": "新界区", "線上": "线上平台" },
-    hint: "点击标题或按钮直达原网页",
+    hintA: "点击标题或按钮直達原网页",
+    hintB: "手指向上轻推切换下一条",
     count: n => `共 ${n} 条有效情报`,
     source: "来源：",
     expire: "保留至过期：",
-    copy: "复制链接",
+    copy: "复制",
     copied: "已复制链接！",
     go: "查看原文 →",
-    empty: "暂无符合条件的情报"
+    empty: "暂无符合条件的情报",
+    emptyFav: "还没有收藏任何优惠，点击卡片上的 ❤️ 即可加入（过期自动清除）",
+    favBtn: "收藏",
+    shareBtn: "分享",
+    openBtn: "详情"
   },
   "en": {
     title: "Deals & Events Hub",
-    search: "Search brands, food, games or keywords...",
-    cats: { all: "All", food: "Food & Market", deal: "Shopping", activity: "Events", game: "Gaming" },
+    search: "Search brands, food, games...",
+    cats: { all: "All", fav: "❤️ Favorites", food: "Food", deal: "Shopping", activity: "Events", game: "Gaming" },
     dists: { all: "All Areas", "全港通用": "Territory-wide", "九龍": "Kowloon", "港島": "HK Island", "新界": "New Territories", "線上": "Online" },
-    hint: "Tap title or button to open source",
+    hintA: "Tap title or button to open source",
+    hintB: "Swipe up for next deal",
     count: n => `${n} active deals`,
     source: "Source: ",
     expire: "Valid until: ",
-    copy: "Copy Link",
+    copy: "Copy",
     copied: "Link copied!",
     go: "Open →",
-    empty: "No matching deals found"
+    empty: "No matching deals found",
+    emptyFav: "No favorites yet. Tap ❤️ on any deal to save.",
+    favBtn: "Save",
+    shareBtn: "Share",
+    openBtn: "Open"
   }
 };
 
-let dealsData = [], currentCat = 'all', currentDist = 'all', keyword = '', currentLang = 'zh-HK';
+let dealsData = [], currentCat = 'all', currentDist = 'all', keyword = '', currentLang = 'zh-HK', viewMode = 'a';
+let currentUser = localStorage.getItem('jetso_current_user') || '預設賬戶';
 const transCache = {};
+
+function getUserFavs() {
+  try { return JSON.parse(localStorage.getItem('jetso_favs_' + currentUser) || '[]'); } catch { return []; }
+}
+
+function toggleFav(link, e) {
+  if (e) e.stopPropagation();
+  let favs = getUserFavs();
+  favs = favs.includes(link) ? favs.filter(x => x !== link) : [link, ...favs];
+  localStorage.setItem('jetso_favs_' + currentUser, JSON.stringify(favs));
+  render();
+}
+
+function switchAccount() {
+  const name = prompt(`目前賬戶：【${currentUser}】\n輸入新的個人賬戶名稱（各賬戶收藏獨立保存）：`, currentUser);
+  if (name && name.trim()) {
+    currentUser = name.trim();
+    localStorage.setItem('jetso_current_user', currentUser);
+    document.getElementById('userBtn').innerText = '👤 ' + currentUser;
+    render();
+  }
+}
 
 async function translateText(text, targetLang) {
   if (targetLang === 'zh-HK' || !text) return text;
@@ -144,105 +207,97 @@ async function translateText(text, targetLang) {
   if (transCache[key]) return transCache[key];
   const pair = targetLang === 'zh-CN' ? 'zh-TW|zh-CN' : 'zh-TW|en';
   try {
-    const api = "https://mymemory.translated." + "net/get?q=";
-    const res = await fetch(`${api}${encodeURIComponent(text.slice(0, 180))}&langpair=${pair}`);
+    const res = await fetch(`https://translated.net{encodeURIComponent(text.slice(0, 180))}&langpair=${pair}`);
     const data = await res.json();
     const out = data.responseData?.translatedText || text;
     transCache[key] = out;
     return out;
-  } catch {
-    return text;
-  }
+  } catch { return text; }
 }
 
 function applyUILang() {
   const t = i18n[currentLang];
   document.getElementById('siteTitle').innerText = t.title;
   document.getElementById('searchInput').placeholder = t.search;
-  document.getElementById('tab-all').innerText = t.cats.all;
-  document.getElementById('tab-food').innerText = t.cats.food;
-  document.getElementById('tab-deal').innerText = t.cats.deal;
-  document.getElementById('tab-activity').innerText = t.cats.activity;
-  document.getElementById('tab-game').innerText = t.cats.game;
-  document.getElementById('dist-all').innerText = t.dists.all;
-  document.getElementById('dist-hk').innerText = t.dists["全港通用"];
-  document.getElementById('dist-kl').innerText = t.dists["九龍"];
-  document.getElementById('dist-hki').innerText = t.dists["港島"];
-  document.getElementById('dist-nt').innerText = t.dists["新界"];
-  document.getElementById('dist-on').innerText = t.dists["線上"];
-  document.getElementById('hintText').innerText = t.hint;
+  ['all','fav','food','deal','activity','game'].forEach(k => document.getElementById('tab-'+k).innerText = t.cats[k]);
+  const dMap = { 'dist-all':'all', 'dist-hk':'全港通用', 'dist-kl':'九龍', 'dist-hki':'港島', 'dist-nt':'新界', 'dist-on':'線上' };
+  Object.keys(dMap).forEach(id => document.getElementById(id).innerText = t.dists[dMap[id]]);
+  document.getElementById('hintText').innerText = viewMode === 'b' ? t.hintB : t.hintA;
 }
 
 async function loadDeals() {
+  document.getElementById('userBtn').innerText = '👤 ' + currentUser;
   try {
     const res = await fetch('deals.json?t=' + Date.now());
     dealsData = await res.json();
+    const today = new Date().toISOString().split('T')[0];
+    const validLinks = new Set(dealsData.filter(d => d.expire >= today && d.link).map(d => d.link));
+    localStorage.setItem('jetso_favs_' + currentUser, JSON.stringify(getUserFavs().filter(l => validLinks.has(l))));
     render();
-  } catch (e) {
-    document.getElementById('list').innerHTML = '<div class="empty">載入失敗，請重新整理頁面</div>';
-  }
+  } catch { document.getElementById('list').innerHTML = '<div class="empty">載入失敗，請重新整理</div>'; }
 }
 
 async function render() {
   const t = i18n[currentLang];
   const today = new Date().toISOString().split('T')[0];
   const list = document.getElementById('list');
+  const userFavs = getUserFavs();
+
   const filtered = dealsData.filter(item => {
     if (!item.link || item.expire < today) return false;
-    if (currentCat !== 'all' && item.cat !== currentCat) return false;
+    if (currentCat === 'fav' && !userFavs.includes(item.link)) return false;
+    if (currentCat !== 'all' && currentCat !== 'fav' && item.cat !== currentCat) return false;
     if (currentDist !== 'all' && item.dist !== currentDist) return false;
     const kw = keyword.toLowerCase();
-    if (kw && !(item.title + item.desc + (item.brand || '') + (item.source || '')).toLowerCase().includes(kw)) return false;
-    return true;
+    return !kw || (item.title + item.desc + (item.brand || '') + (item.source || '')).toLowerCase().includes(kw);
   });
 
   document.getElementById('countText').innerText = t.count(filtered.length);
-
-  if (filtered.length === 0) {
-    list.innerHTML = `<div class="empty">${t.empty}</div>`;
+  if (!filtered.length) {
+    list.innerHTML = `<div class="empty">${currentCat === 'fav' ? t.emptyFav : t.empty}</div>`;
     return;
   }
 
-  const displayItems = filtered.slice(0, 60);
-  const cards = await Promise.all(displayItems.map(async item => {
-    let title = item.title;
-    let desc = item.desc;
-    let brand = item.brand || '精選商戶';
-    let source = item.source || '情報站';
-    const distLabel = t.dists[item.dist] || item.dist;
-    const catLabel = t.cats[item.cat] || item.cat;
-
+  const cards = await Promise.all(filtered.slice(0, 60).map(async item => {
+    let title = item.title, desc = item.desc;
     if (currentLang !== 'zh-HK') {
       title = await translateText(title, currentLang);
       desc = await translateText(desc, currentLang);
     }
+    const brand = item.brand || '精選商戶', source = item.source || '情報站';
+    const distLabel = t.dists[item.dist] || item.dist, catLabel = t.cats[item.cat] || item.cat;
+    const isLiked = userFavs.includes(item.link);
+    const sTitle = title.replace(/'/g, ""), sLink = item.link.replace(/'/g, "");
 
-    const safeTitle = title.replace(/'/g, "");
-    return `
-      <div class="card">
-        <div class="tag-row">
-          <div class="left-tags">
-            <span class="cat-tag">${catLabel}</span>
-            <span class="brand-tag">${brand}</span>
-          </div>
-          <span class="dist-tag">${distLabel}</span>
+    if (viewMode === 'b') {
+      const bg = item.img ? `<img class="reel-bg-img" src="${item.img}" alt="">` : '';
+      return `<div class="reel-card">${bg}<div class="reel-overlay"></div>
+        <div class="reel-content">
+          <div class="reel-badges"><span class="reel-badge">${catLabel}</span><span class="reel-badge dark">${brand}</span><span class="reel-badge dark">${distLabel}</span></div>
+          <div class="reel-title">${title}</div>
+          <div class="reel-desc">${desc}</div>
+          <div class="reel-meta">${t.source}${source} ｜ ${t.expire}${item.expire}</div>
+          <a class="reel-cta" href="${item.link}" target="_blank" rel="noopener">${t.go}</a>
         </div>
-        <a class="card-title-link" href="${item.link}" target="_blank" rel="noopener">
-          <h3>${title} ↗</h3>
-        </a>
-        <p>${desc}</p>
-        <div class="source-info">${t.source}${source}</div>
-        <div class="footer-row">
-          <span style="font-size:0.75rem;color:#94a3b8;">${t.expire}${item.expire}</span>
-          <div class="action-group">
-            <button class="copy-btn" onclick="copyShare('${safeTitle}', '${item.link}')">${t.copy}</button>
-            <a class="go-btn" href="${item.link}" target="_blank" rel="noopener">${t.go}</a>
-          </div>
+        <div class="reel-sidebar">
+          <button class="reel-action" onclick="toggleFav('${sLink}',event)"><div class="reel-circle ${isLiked?'liked':''}">${isLiked?'❤️':'🤍'}</div><span>${t.favBtn}</span></button>
+          <button class="reel-action" onclick="copyShare('${sTitle}','${sLink}')"><div class="reel-circle">🔗</div><span>${t.shareBtn}</span></button>
+          <a class="reel-action" href="${item.link}" target="_blank" rel="noopener"><div class="reel-circle">↗️</div><span>${t.openBtn}</span></a>
+        </div></div>`;
+    }
+    return `<div class="card">
+      <div class="tag-row"><div class="left-tags"><span class="cat-tag">${catLabel}</span><span class="brand-tag">${brand}</span></div><span class="dist-tag">${distLabel}</span></div>
+      <a class="card-title-link" href="${item.link}" target="_blank" rel="noopener"><h3>${title} ↗</h3></a>
+      <p>${desc}</p>
+      <div class="source-info">${t.source}${source}</div>
+      <div class="footer-row"><span style="font-size:0.75rem;color:#94a3b8;">${t.expire}${item.expire}</span>
+        <div class="action-group">
+          <button class="heart-btn ${isLiked?'liked':''}" onclick="toggleFav('${sLink}',event)">${isLiked?'❤️':'🤍'}</button>
+          <button class="copy-btn" onclick="copyShare('${sTitle}','${sLink}')">${t.copy}</button>
+          <a class="go-btn" href="${item.link}" target="_blank" rel="noopener">${t.go}</a>
         </div>
-      </div>
-    `;
+      </div></div>`;
   }));
-
   list.innerHTML = cards.join('');
 }
 
@@ -251,9 +306,20 @@ function copyShare(title, link) {
   alert(i18n[currentLang].copied);
 }
 
+document.getElementById('modeSwitch').addEventListener('click', e => {
+  if (!e.target.classList.contains('pill-btn')) return;
+  document.querySelectorAll('#modeSwitch .pill-btn').forEach(b => b.classList.remove('active'));
+  e.target.classList.add('active');
+  viewMode = e.target.dataset.mode;
+  document.body.classList.toggle('in-mode-b', viewMode === 'b');
+  document.getElementById('list').className = viewMode === 'b' ? 'container mode-b' : 'container mode-a';
+  applyUILang();
+  render();
+});
+
 document.getElementById('langSwitch').addEventListener('click', e => {
-  if (!e.target.classList.contains('lang-btn')) return;
-  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  if (!e.target.classList.contains('pill-btn')) return;
+  document.querySelectorAll('#langSwitch .pill-btn').forEach(b => b.classList.remove('active'));
   e.target.classList.add('active');
   currentLang = e.target.dataset.lang;
   applyUILang();
@@ -286,4 +352,6 @@ loadDeals();
 </script>
 </body>
 </html>
+
+
 
