@@ -12,28 +12,21 @@
 <style>
   :root { --p: #1d4ed8; --t: #234696; --b: #081229; --bg: #f1f5f9; }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", sans-serif; }
-  body { background: var(--bg); color: #1e293b; padding-bottom: 35px; }
-  header { background: linear-gradient(135deg, var(--t), var(--b)); color: #fff; padding: 10px 12px 12px; position: sticky; top: 0; z-index: 20; }
-  .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 8px; }
-  .brand { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  body { background: var(--bg); color: #1e293b; padding-bottom: 68px; }
+  header { background: linear-gradient(135deg, var(--t), var(--b)); color: #fff; padding: 10px 12px 10px; position: sticky; top: 0; z-index: 20; }
+  .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .brand { display: flex; align-items: center; gap: 8px; }
   .logo { width: 28px; height: 28px; border-radius: 7px; object-fit: cover; }
-  h1 { font-size: 0.96rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .ctrls { display: flex; gap: 4px; flex-shrink: 0; }
-  .pills { display: flex; background: rgba(255,255,255,0.16); border-radius: 14px; padding: 2px; }
-  .pbtn { background: none; border: none; color: rgba(255,255,255,0.85); font-size: 0.7rem; padding: 4px 6px; border-radius: 12px; cursor: pointer; font-weight: 700; }
-  .pbtn.active { background: #fff; color: var(--b); }
-  .ubtn { background: rgba(255,255,255,0.2); border: none; color: #fff; font-size: 0.7rem; padding: 4px 7px; border-radius: 12px; cursor: pointer; max-width: 68px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .srow { display: flex; gap: 6px; }
-  .sbox { flex: 1; padding: 8px 13px; border: none; border-radius: 20px; font-size: 0.88rem; outline: none; }
-  .rbtn { background: #2563eb; border: 1px solid rgba(255,255,255,0.3); color: #fff; padding: 7px 11px; border-radius: 18px; font-size: 0.78rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
+  h1 { font-size: 1rem; white-space: nowrap; }
+  .rbtn { background: #2563eb; border: 1px solid rgba(255,255,255,0.3); color: #fff; padding: 5px 11px; border-radius: 16px; font-size: 0.76rem; font-weight: 700; cursor: pointer; }
+  .sbox { width: 100%; padding: 8px 13px; border: none; border-radius: 20px; font-size: 0.88rem; outline: none; }
   .bar { display: flex; overflow-x: auto; gap: 6px; padding: 7px 12px; background: #fff; border-bottom: 1px solid #e2e8f0; scrollbar-width: none; }
   .bar::-webkit-scrollbar { display: none; }
   .btn { padding: 4px 11px; border-radius: 15px; border: 1px solid #cbd5e1; background: #fff; font-size: 0.8rem; white-space: nowrap; cursor: pointer; }
   .btn.active { background: var(--p); color: #fff; border-color: var(--p); font-weight: bold; }
-  .btn.fav.active { background: #e11d48; border-color: #e11d48; }
   .dist.active { background: var(--b); border-color: var(--b); }
   .chip { padding: 4px 10px; border-radius: 14px; border: 1px solid #bfdbfe; background: #eff6ff; color: #1d4ed8; font-size: 0.76rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
-  .stat { padding: 7px 14px 0; font-size: 0.75rem; color: #64748b; display: flex; justify-content: space-between; }
+  .stat { padding: 6px 14px 0; font-size: 0.74rem; color: #64748b; display: flex; justify-content: space-between; }
   .mode-a { padding: 10px 14px; display: flex; flex-direction: column; gap: 11px; }
   .card { background: #fff; border-radius: 10px; padding: 13px 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); border-left: 4px solid var(--p); }
   .trow { display: flex; justify-content: space-between; font-size: 0.72rem; margin-bottom: 7px; }
@@ -52,131 +45,36 @@
   .hbtn.liked { background: #ffe4e6; border-color: #fda4af; }
   .gbtn { background: var(--p); color: #fff; text-decoration: none; padding: 5px 11px; border-radius: 6px; font-size: 0.8rem; font-weight: bold; }
   .cbtn { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 5px 9px; border-radius: 6px; cursor: pointer; font-size: 0.8rem; }
-  body.in-b { padding-bottom: 0; overflow: hidden; }
-  .mode-b { height: calc(100vh - 195px); overflow-y: scroll; scroll-snap-type: y mandatory; background: #050b18; }
-  .rcard { height: calc(100vh - 195px); scroll-snap-align: start; scroll-snap-stop: always; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px 72px 24px 18px; color: #fff; background: radial-gradient(circle at top right, #1e3a8a, #081229 70%); overflow: hidden; }
+  /* 修正版面 B 動態高度，完整顯示底部按鈕不被切斷 */
+  body.in-b { padding-bottom: 58px; overflow: hidden; }
+  .mode-b { height: calc(100dvh - 245px); overflow-y: scroll; scroll-snap-type: y mandatory; background: #050b18; }
+  .rcard { height: calc(100dvh - 245px); scroll-snap-align: start; scroll-snap-stop: always; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px 68px 22px 16px; color: #fff; background: radial-gradient(circle at top right, #1e3a8a, #081229 70%); overflow: hidden; }
   .rbg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.32; }
-  .rov { position: absolute; inset: 0; background: linear-gradient(to top, rgba(5,11,24,0.96) 25%, rgba(5,11,24,0.4) 80%); }
+  .rov { position: absolute; inset: 0; background: linear-gradient(to top, rgba(5,11,24,0.97) 30%, rgba(5,11,24,0.35) 85%); }
   .rcnt { position: relative; z-index: 2; }
-  .rtitle { font-size: 1.28rem; font-weight: 800; line-height: 1.38; margin: 10px 0; }
-  .rdesc { font-size: 0.9rem; color: rgba(255,255,255,0.85); margin-bottom: 12px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
-  .rcta { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 22px; font-weight: 700; font-size: 0.9rem; margin-top: 8px; }
-  .rside { position: absolute; right: 12px; bottom: 28px; z-index: 3; display: flex; flex-direction: column; gap: 16px; align-items: center; }
-  .ract { display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: none; color: #fff; cursor: pointer; text-decoration: none; font-size: 0.72rem; }
-  .rcir { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,0.16); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; }
+  .rtitle { font-size: 1.18rem; font-weight: 800; line-height: 1.35; margin: 8px 0; }
+  .rdesc { font-size: 0.86rem; color: rgba(255,255,255,0.85); margin-bottom: 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .rcta { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: 8px 18px; border-radius: 20px; font-weight: 700; font-size: 0.86rem; }
+  .rside { position: absolute; right: 12px; bottom: 22px; z-index: 3; display: flex; flex-direction: column; gap: 14px; align-items: center; }
+  .ract { display: flex; flex-direction: column; align-items: center; gap: 3px; background: none; border: none; color: #fff; cursor: pointer; font-size: 0.7rem; }
+  .rcir { width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; }
   .rcir.liked { background: rgba(225,29,72,0.9); }
+  /* 底部原生 APP 導航欄與設定頁 */
+  .bnav { position: fixed; bottom: 0; left: 0; right: 0; height: 58px; background: #fff; border-top: 1px solid #cbd5e1; display: flex; z-index: 30; }
+  .nitem { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: none; border: none; color: #64748b; font-size: 0.72rem; font-weight: 600; cursor: pointer; }
+  .nitem.active { color: var(--p); font-weight: 800; }
+  .nicon { font-size: 1.25rem; }
+  .set-box { padding: 16px; display: none; flex-direction: column; gap: 14px; }
+  .set-box.show { display: flex; }
+  .scard { background: #fff; border-radius: 12px; padding: 15px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+  .scard h3 { font-size: 0.95rem; margin-bottom: 10px; color: #0f172a; }
+  .sbtns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .sbtn { flex: 1; padding: 9px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; font-size: 0.85rem; font-weight: 700; cursor: pointer; text-align: center; }
+  .sbtn.active { background: var(--p); color: #fff; border-color: var(--p); }
+  .uinput { width: 100%; padding: 9px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; margin-bottom: 8px; }
   .empty { text-align: center; color: #64748b; padding: 50px 20px; }
 </style>
 </head>
-<body>
-<header>
-  <div class="top-bar">
-    <div class="brand"><img class="logo" src="image_d26909fc (6).jpg"><h1 id="t-title">生活著數・情報聚合</h1></div>
-    <div class="ctrls">
-      <button class="ubtn" id="ubtn">👤 預設賬戶</button>
-      <div class="pills" id="msw"><button class="pbtn active" data-m="a">版面A</button><button class="pbtn" data-m="b">版面B</button></div>
-      <div class="pills" id="lsw"><button class="pbtn active" data-l="hk">繁</button><button class="pbtn" data-l="cn">简</button><button class="pbtn" data-l="en">EN</button></div>
-    </div>
-  </div>
-  <div class="srow">
-    <input type="text" id="q" class="sbox" placeholder="搜尋商戶、活動、美食或關鍵字...">
-    <button class="rbtn" id="rbtn">🔄 一鍵更新</button>
-  </div>
-</header>
-<div class="bar" id="cats">
-  <button class="btn active" data-c="all">全部情報</button>
-  <button class="btn fav" data-c="fav">❤️ 我的最愛</button>
-  <button class="btn" data-c="activity">精選活動</button>
-  <button class="btn" data-c="food">美食超市</button>
-  <button class="btn" data-c="deal">生活購物</button>
-  <button class="btn" data-c="game">電玩遊戲</button>
-</div>
-<div class="bar" id="dists">
-  <button class="btn dist active" data-d="all">全部地區</button>
-  <button class="btn dist" data-d="全港通用">全港通用</button>
-  <button class="btn dist" data-d="九龍">九龍區</button>
-  <button class="btn dist" data-d="港島">港島區</button>
-  <button class="btn dist" data-d="新界">新界區</button>
-  <button class="btn dist" data-d="線上">線上平台</button>
-</div>
-<div class="bar">
-  <button class="chip" id="b-brief">📋 複製家庭早報</button>
-  <button class="chip" id="b-rand">🎲 隨機抽一條</button>
-  <button class="chip" data-kw="市集">🎪 市集</button>
-  <button class="chip" data-kw="展覽">🖼️ 展覽</button>
-  <button class="chip" data-kw="KKday">🧳 KKday</button>
-  <button class="chip" data-kw="麥當勞">🍔 麥當勞</button>
-</div>
-<div class="stat"><span id="cnt">載入中...</span><span id="hint">點擊標題或按鈕直達原網頁</span></div>
-<div class="mode-a" id="list"><div class="empty">正在載入最新情報...</div></div>
-<script>
-const L = {
-  hk: { title:"生活著數・情報聚合", q:"搜尋商戶、活動、美食或關鍵字...", ref:"🔄 一鍵更新", c:{all:"全部情報",fav:"❤️ 我的最愛",activity:"精選活動",food:"美食超市",deal:"生活購物",game:"電玩遊戲"}, d:{all:"全部地區","全港通用":"全港通用","九龍":"九龍區","港島":"港島區","新界":"新界區","線上":"線上平台"}, hA:"點擊標題或按鈕直達原網頁", hB:"手指向上輕推切換下一條", cnt:n=>`共 ${n} 條有效情報`, src:"來源：", exp:"有效至：", cp:"複製", ok:"已複製連結！", go:"查看原文 →", emp:"暫無符合條件的情報", empF:"未有收藏，點 ❤️ 即可加入", n:"🆕 今日最新", u:d=>`🔥 剩 ${d} 天` },
-  cn: { title:"生活优惠・情报聚合", q:"搜索商户、活动、美食或关键字...", ref:"🔄 一键更新", c:{all:"全部情报",fav:"❤️ 我的最爱",activity:"精选活动",food:"美食超市",deal:"生活购物",game:"电玩游戏"}, d:{all:"全部地区","全港通用":"全港通用","九龍":"九龙区","港島":"港岛区","新界":"新界区","線上":"线上平台"}, hA:"点击标题或按钮直达原网页", hB:"手指向上轻推切换下一条", cnt:n=>`共 ${n} 条有效情报`, src:"来源：", exp:"有效至：", cp:"复制", ok:"已复制链接！", go:"查看原文 →", emp:"暂无符合条件的情报", empF:"未有收藏，点 ❤️ 即可加入", n:"🆕 今日最新", u:d=>`🔥 剩 ${d} 天` },
-  en: { title:"Deals & Events Hub", q:"Search brands, events, food...", ref:"🔄 Refresh", c:{all:"All",fav:"❤️ Favorites",activity:"Events",food:"Food",deal:"Shopping",game:"Gaming"}, d:{all:"All Areas","全港通用":"Territory-wide","九龍":"Kowloon","港島":"HK Island","新界":"New Territories","線上":"Online"}, hA:"Tap title or button to open", hB:"Swipe up for next deal", cnt:n=>`${n} active deals`, src:"Source: ", exp:"Valid until: ", cp:"Copy", ok:"Copied!", go:"Open →", emp:"No matching deals", empF:"No favorites yet. Tap ❤️ to save.", n:"🆕 New", u:d=>`🔥 ${d}d left` }
-};
-let data = [], cat = 'all', dist = 'all', kw = '', lang = 'hk', mode = 'a', user = localStorage.getItem('j_user') || '預設賬戶';
-
-const getFavs = () => { try { return JSON.parse(localStorage.getItem('j_fav_' + user) || '[]'); } catch { return []; } };
-const togFav = (link) => { let f = getFavs(); f = f.includes(link) ? f.filter(x => x !== link) : [link, ...f]; localStorage.setItem('j_fav_' + user, JSON.stringify(f)); render(); };
-const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt !== undefined) e.innerText = txt; return e; };
-
-function setLang() {
-  const t = L[lang];
-  document.getElementById('t-title').innerText = t.title;
-  document.getElementById('q').placeholder = t.q;
-  document.getElementById('rbtn').innerText = t.ref;
-  document.querySelectorAll('#cats .btn').forEach(b => b.innerText = t.c[b.dataset.c]);
-  document.querySelectorAll('#dists .btn').forEach(b => b.innerText = t.d[b.dataset.d]);
-  document.getElementById('hint').innerText = mode === 'b' ? t.hB : t.hA;
-}
-
-async function load() {
-  document.getElementById('ubtn').innerText = '👤 ' + user;
-  try {
-    const res = await fetch('deals.json?t=' + Date.now());
-    data = await res.json();
-    const today = new Date().toISOString().split('T')[0];
-    const valid = new Set(data.filter(d => d.expire >= today && d.link).map(d => d.link));
-    localStorage.setItem('j_fav_' + user, JSON.stringify(getFavs().filter(l => valid.has(l))));
-    render();
-  } catch { document.getElementById('list').innerHTML = '<div class="empty">載入失敗，請重新整理</div>'; }
-}
-
-function render() {
-  const t = L[lang], today = new Date().toISOString().split('T')[0], ms = new Date(today).getTime();
-  const list = document.getElementById('list'), favs = getFavs();
-  const listData = data.filter(i => i.link && i.expire >= today && (cat === 'fav' ? favs.includes(i.link) : (cat === 'all' || i.cat === cat)) && (dist === 'all' || i.dist === dist) && (!kw || (i.title + i.desc + (i.brand || '')).toLowerCase().includes(kw.toLowerCase())));
-  document.getElementById('cnt').innerText = t.cnt(listData.length);
-  list.innerHTML = '';
-  if (!listData.length) { list.appendChild(el('div', 'empty', cat === 'fav' ? t.empF : t.emp)); return; }
-  listData.slice(0, 60).forEach(i => {
-    const liked = favs.includes(i.link), days = Math.ceil((new Date(i.expire).getTime() - ms) / 86400000);
-    if (mode === 'b') {
-      const c = el('div', 'rcard');
-      if (i.img) { const im = el('img', 'rbg'); im.src = i.img; c.appendChild(im); }
-      c.appendChild(el('div', 'rov'));
-      const cnt = el('div', 'rcnt'), bgs = el('div', 'tags');
-      bgs.append(el('span', 'tag', t.c[i.cat] || i.cat), el('span', 'tag b', i.brand || '精選'), el('span', 'tag b', t.d[i.dist] || i.dist));
-      if (i.added === today) bgs.appendChild(el('span', 'tag n', t.n));
-      if (days >= 0 && days <= 2) bgs.appendChild(el('span', 'tag u', t.u(days || 1)));
-      cnt.append(bgs, el('div', 'rtitle', i.title), el('div', 'rdesc', i.desc));
-      const a = el('a', 'rcta', t.go); a.href = i.link; a.target = '_blank'; cnt.appendChild(a);
-      const sd = el('div', 'rside');
-      const fb = el('button', 'ract'); fb.onclick = () => togFav(i.link); fb.append(el('div', liked ? 'rcir liked' : 'rcir', liked ? '❤️' : '🤍'), el('span', '', '收藏'));
-      const sb = el('button', 'ract'); sb.onclick = () => { navigator.clipboard.writeText(i.title + '\n' + i.link); alert(t.ok); }; sb.append(el('div', 'rcir', '🔗'), el('span', '', '分享'));
-      sd.append(fb, sb); c.append(cnt, sd); list.appendChild(c);
-    } else {
-      const c = el('div', 'card'), tr = el('div', 'trow'), tgs = el('div', 'tags');
-      tgs.append(el('span', 'tag', t.c[i.cat] || i.cat), el('span', 'tag b', i.brand || '精選'));
-      if (i.added === today) tgs.appendChild(el('span', 'tag n', t.n));
-      if (days >= 0 && days <= 2) tgs.appendChild(el('span', 'tag u', t.u(days || 1)));
-      tr.append(tgs, el('span', '', t.d[i.dist] || i.dist));
-      const tl = el('a', 'tlink'); tl.href = i.link; tl.target = '_blank'; tl.appendChild(el('h3', '', i.title + ' ↗'));
-      const fr = el('div', 'frow'), acts = el('div', 'acts');
-      const hb = el('button', liked ? 'hbtn liked' : 'hbtn', liked ? '❤️' : '🤍'); hb.onclick = () => togFav(i.link);
-      const cb = el('button', 'cbtn', t.cp); cb.onclick = () => { navigator.clipboard.writeText(i.title + '\n' + i.link); alert(t.ok); };
-      const gb = el('a', 'gbtn', t.go); gb.href = i.link; gb.target = '_blank';
       acts.append(hb, cb, gb); fr.append(el('span', 'src', t.exp + i.expire), acts);
       c.append(tr, tl, el('p', '', i.desc), el('div', 'src', t.src + (i.source || '情報站')), fr);
       list.appendChild(c);
@@ -184,22 +82,29 @@ function render() {
   });
 }
 
-document.getElementById('ubtn').onclick = () => { const n = prompt('輸入個人賬戶名稱（各賬戶收藏獨立保存）：', user); if (n && n.trim()) { user = n.trim(); localStorage.setItem('j_user', user); load(); } };
+document.querySelectorAll('.nitem').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.nitem').forEach(x => x.classList.remove('active')); b.classList.add('active');
+  navTab = b.dataset.nav;
+  const isSet = navTab === 'set';
+  document.getElementById('main-filters').style.display = isSet ? 'none' : 'block';
+  document.getElementById('list').style.display = isSet ? 'none' : (mode === 'b' ? 'block' : 'flex');
+  document.getElementById('settings-view').classList.toggle('show', isSet);
+  syncUI(); render();
+});
+document.getElementById('u-save').onclick = () => { const v = document.getElementById('u-input').value.trim(); if (v) { user = v; localStorage.setItem('j_user', v); setCookie('j_user', v); alert('已永久儲存賬戶：' + v); load(); } };
+document.getElementById('msw').onclick = e => { if (!e.target.dataset.m) return; mode = e.target.dataset.m; localStorage.setItem('j_mode', mode); setCookie('j_mode', mode); syncUI(); render(); };
+document.getElementById('lsw').onclick = e => { if (!e.target.dataset.l) return; lang = e.target.dataset.l; localStorage.setItem('j_lang', lang); setCookie('j_lang', lang); syncUI(); render(); };
 document.getElementById('rbtn').onclick = async () => {
   const b = document.getElementById('rbtn'); b.innerText = '⏳ 同步中...'; await load();
   try {
-    const api = 'https://api.rss2json.' + 'com/v1/api.json?rss_url=';
-    const feed = 'https://www.jetsoclub.' + 'com/feed/';
-    const r = await fetch(api + encodeURIComponent(feed));
+    const r = await fetch('https://api.rss2json.' + 'com/v1/api.json?rss_url=' + encodeURIComponent('https://www.jetsoclub.' + 'com/feed/'));
     const d = await r.json(), ex = new Set(data.map(x => x.link)), td = new Date().toISOString().split('T')[0];
     let add = 0;
     (d.items || []).slice(0, 15).forEach(x => { if (x.link && !ex.has(x.link)) { data.unshift({ cat:'deal', dist:'全港通用', brand:'即時情報', source:'JetsoClub', title:x.title, desc:(x.description||'').replace(/<[^>]+>/g,'').slice(0,70), link:x.link, added:td, expire:'2027-02-28' }); add++; } });
     render(); b.innerText = add ? `✅ 新增 ${add} 條` : '✅ 已是最新';
   } catch { b.innerText = '✅ 已刷新'; }
-  setTimeout(setLang, 2000);
+  setTimeout(syncUI, 2000);
 };
-document.getElementById('msw').onclick = e => { if (!e.target.dataset.m) return; document.querySelectorAll('#msw .pbtn').forEach(x => x.classList.remove('active')); e.target.classList.add('active'); mode = e.target.dataset.m; document.body.classList.toggle('in-b', mode === 'b'); document.getElementById('list').className = 'mode-' + mode; setLang(); render(); };
-document.getElementById('lsw').onclick = e => { if (!e.target.dataset.l) return; document.querySelectorAll('#lsw .pbtn').forEach(x => x.classList.remove('active')); e.target.classList.add('active'); lang = e.target.dataset.l; setLang(); render(); };
 document.getElementById('cats').onclick = e => { if (!e.target.dataset.c) return; document.querySelectorAll('#cats .btn').forEach(x => x.classList.remove('active')); e.target.classList.add('active'); cat = e.target.dataset.c; render(); };
 document.getElementById('dists').onclick = e => { if (!e.target.dataset.d) return; document.querySelectorAll('#dists .btn').forEach(x => x.classList.remove('active')); e.target.classList.add('active'); dist = e.target.dataset.d; render(); };
 document.getElementById('q').oninput = e => { kw = e.target.value.trim(); render(); };
@@ -207,7 +112,7 @@ document.querySelectorAll('[data-kw]').forEach(c => c.onclick = () => { const q 
 document.getElementById('b-rand').onclick = () => { const td = new Date().toISOString().split('T')[0], p = data.filter(d => d.link && d.expire >= td); if (p.length) { const x = p[Math.floor(Math.random() * p.length)]; if (confirm(`🎲 抽中：\n【${x.brand||'精選'}】${x.title}\n\n按確定打開！`)) window.open(x.link, '_blank'); } };
 document.getElementById('b-brief').onclick = () => { const td = new Date().toISOString().split('T')[0], top = data.filter(d => d.link && d.expire >= td).slice(0, 6); navigator.clipboard.writeText(`📅 ${td} 今日著數精選：\n\n` + top.map((d, i) => `${i+1}. 【${d.brand||'優惠'}】${d.title}\n👉 ${d.link}`).join('\n\n')); alert('已複製家庭早報！'); };
 
-setLang(); load();
+load();
 </script>
 </body>
 </html>
