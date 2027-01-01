@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>香港生活著數與優惠</title>
+<style>
+  :root { --primary: #e60012; --bg: #f4f5f7; --card: #ffffff; --text: #222; }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", sans-serif; }
+  body { background: var(--bg); color: var(--text); padding-bottom: 30px; }
+  header { background: var(--primary); color: #fff; padding: 16px; text-align: center; position: sticky; top: 0; z-index: 10; }
+  header h1 { font-size: 1.2rem; margin-bottom: 10px; }
+  .search-box { width: 100%; padding: 10px 14px; border: none; border-radius: 20px; font-size: 0.95rem; outline: none; }
+  .tabs, .districts { display: flex; overflow-x: auto; gap: 8px; padding: 10px 14px; background: #fff; border-bottom: 1px solid #eee; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar, .districts::-webkit-scrollbar { display: none; }
+  .btn { padding: 6px 14px; border-radius: 16px; border: 1px solid #ddd; background: #fff; font-size: 0.85rem; white-space: nowrap; cursor: pointer; }
+  .btn.active { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: bold; }
+  .districts .btn.active { background: #333; border-color: #333; }
+  .container { padding: 12px 14px; display: flex; flex-direction: column; gap: 12px; }
+  .card { background: var(--card); border-radius: 10px; padding: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+  .tag-row { display: flex; justify-content: space-between; font-size: 0.75rem; margin-bottom: 6px; }
+  .cat-tag { background: #ffeaea; color: var(--primary); padding: 2px 8px; border-radius: 4px; font-weight: bold; }
+  .dist-tag { color: #666; }
+  .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .card p { font-size: 0.88rem; color: #555; line-height: 1.4; margin-bottom: 10px; }
+  .footer-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: #888; border-top: 1px dashed #eee; padding-top: 8px; }
+  .copy-btn { background: #f0f0f0; border: none; padding: 4px 10px; border-radius: 6px; color: #333; cursor: pointer; font-size: 0.8rem; }
+  .empty { text-align: center; color: #888; padding: 40px 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🇭🇰 香港生活著數聚合</h1>
+  <input type="text" id="searchInput" class="search-box" placeholder="搜尋商戶、美食、遊戲或關鍵字...">
+</header>
+
+<div class="tabs" id="catTabs">
+  <button class="btn active" data-cat="all">全部</button>
+  <button class="btn" data-cat="activity">香港活動</button>
+  <button class="btn" data-cat="deal">生活優惠</button>
+  <button class="btn" data-cat="game">電玩遊戲</button>
+  <button class="btn" data-cat="food">美食著數</button>
+</div>
+
+<div class="districts" id="distTabs">
+  <button class="btn active" data-dist="all">全港地區</button>
+  <button class="btn" data-dist="全港通用">全港通用</button>
+  <button class="btn" data-dist="九龍">九龍區</button>
+  <button class="btn" data-dist="港島">港島區</button>
+  <button class="btn" data-dist="新界">新界區</button>
+  <button class="btn" data-dist="線上">線上平台</button>
+</div>
+
+<div class="container" id="list"><div class="empty">正在載入最新優惠...</div></div>
+
+<script>
+const catNames = { activity: '香港活動', deal: '生活優惠', game: '電玩遊戲', food: '美食著數' };
+let dealsData = [], currentCat = 'all', currentDist = 'all', keyword = '';
+
+async function loadDeals() {
+  try {
+    const res = await fetch('deals.json?t=' + Date.now());
+    dealsData = await res.json();
+    render();
+  } catch (e) {
+    document.getElementById('list').innerHTML = '<div class="empty">載入資料失敗，請稍後重試</div>';
+  }
+}
+
+function render() {
+  const today = new Date().toISOString().split('T')[0];
+  const list = document.getElementById('list');
+  const filtered = dealsData.filter(item => {
+    if (item.expire < today) return false;
+    if (currentCat !== 'all' && item.cat !== currentCat) return false;
+    if (currentDist !== 'all' && item.dist !== currentDist) return false;
+    if (keyword && !item.title.includes(keyword) && !item.desc.includes(keyword)) return false;
+    return true;
+  });
+
+  if (filtered.length === 0) {
+    list.innerHTML = '<div class="empty">暫無符合條件的優惠資訊</div>';
+    return;
+  }
+
+  list.innerHTML = filtered.map(item => `
+    <div class="card">
+      <div class="tag-row">
+        <span class="cat-tag">${catNames[item.cat] || '優惠'}</span>
+        <span class="dist-tag">📍 ${item.dist}</span>
+      </div>
+      <h3>${item.title}</h3>
+      <p>${item.desc}</p>
+      <div class="footer-row">
+        <span>截止：${item.expire}</span>
+        <button class="copy-btn" onclick="copyText('${item.title} - ${item.desc}')">複製分享</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function copyText(text) {
+  navigator.clipboard.writeText(text);
+  alert('已複製優惠內容！');
+}
+
+document.getElementById('catTabs').addEventListener('click', e => {
+  if (!e.target.classList.contains('btn')) return;
+  document.querySelectorAll('#catTabs .btn').forEach(b => b.classList.remove('active'));
+  e.target.classList.add('active');
+  currentCat = e.target.dataset.cat;
+  render();
+});
+
+document.getElementById('distTabs').addEventListener('click', e => {
+  if (!e.target.classList.contains('btn')) return;
+  document.querySelectorAll('#distTabs .btn').forEach(b => b.classList.remove('active'));
+  e.target.classList.add('active');
+  currentDist = e.target.dataset.dist;
+  render();
+});
+
+document.getElementById('searchInput').addEventListener('input', e => {
+  keyword = e.target.value.trim();
+  render();
+});
+
+loadDeals();
+</script>
+</body>
+</html>
