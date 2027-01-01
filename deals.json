@@ -1,6 +1,486 @@
 [
   {
     "cat": "game",
+    "dist": "線上",
+    "brand": "HoYoverse",
+    "source": "Steam 官方特賣情報",
+    "title": "Petit Planet: All Active Codes (January 2027)",
+    "desc": "Petit Planetis the newest game from Genshin Impact and Honkai: Star Rail developer HoYoverse, and it's no surprise that it's follo...",
+    "link": "https://store.steampowered.com/news/group/38666666/view/719049336226317911",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "永東巴士",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【永東巴士優惠】HK$100 現金券半價只需 HK$50！適用香港來往澳門及大灣區逾 20 條線路，珠海及清遠長隆都用得！",
+    "desc": "聖誕、新年打算北上玩或者去澳門旅行嘅朋友留意喇！永東巴士推出現金兌換券快閃優惠，HK$50 現金券使用優惠碼後只需 HK$30，HK$100 現金券更低至半價，只需 HK$50！現金券適用於香港來往澳門及大灣區逾 20 條巴士線路，包括珠海及清遠長隆線路，最啱...",
+    "link": "https://www.runhotel.hk/ee-bus-promo-code/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "香港逸東酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【2027 逸東酒店新春啤酒派對】花樣年華喜氣「羊羊」啤酒派對每位 HK$302 起！3 小時任飲生啤、賀年小食、DJ 打碟及啤酒遊戲",
+    "desc": "農曆新年前約埋朋友飲返杯！香港逸東酒店花樣年華將於 2027 年 1 月 29 日舉行喜氣「羊羊」啤酒派對，入場可享晚上 7 時至 10 時共 3 小時無限暢飲 Stella Artois、Suntory 及本地品牌 Gweilo IPA 三款生啤，仲有炸角仔...",
+    "link": "https://www.runhotel.hk/flower-year-cny/",
+    "expire": "2027-01-29"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "香港啟德帝盛酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【香港啟德帝盛酒店除夕倒數派對】Jin Bo Law 空中酒吧每位 HK$398 包三杯飲品！維港夜景、現場 DJ 打碟迎接 2027 年",
+    "desc": "除夕夜想搵個靚景地方倒數迎接 2027 年？位於香港啟德帝盛酒店 15 樓的 Jin Bo Law 空中酒吧，繼去年除夕派對全場爆滿後，今年再度舉辦除夕倒數派對！於 12 月 28 日或之前預訂，可享早鳥優惠，每位只需 HK$398，已包加一服務費及三杯指定飲...",
+    "link": "https://www.runhotel.hk/dorsett-kai-tak-jin-bo-law-countdown-party-2026/",
+    "expire": "2027-12-28"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "都會海逸酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【都會海逸酒店自助餐優惠】自助午餐買一送一人均 HK$348 起、下午茶 HK$318！自助晚餐買二送二，歎龍蝦、鮑魚及任飲餐酒",
+    "desc": "紅磡都會海逸酒店西餐廳 Promenade 將於 12 月 23 日下午 3 時在 KKday 推出新一輪自助餐快閃優惠！「國際美食」自助午餐買一送一，兩位 HK$696 起，人均只需 HK$348 起；周末下午茶自助餐同樣買一送一，人均 HK$318！另外，...",
+    "link": "https://www.runhotel.hk/harbour-plaza-metropolis-promenade-buffet-offer/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "都會海逸酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【都會海逸酒店千鶴日本料理優惠】刺身及鐵板燒日式放題晚餐 HK$728！歎長崎真鯛刺身、A3 和牛，另有鐵板燒半放題早午餐 HK$688 起",
+    "desc": "鍾意食日本料理嘅朋友留意喇！紅磡都會海逸酒店千鶴日本料理推出限時優惠，刺身及鐵板燒日式放題晚餐低至 72 折，成人每位只需 HK$728，另有鐵板燒半放題早午餐每位 HK$688 起，以上價錢均已包括加一服務費。由 2027 年 1 月 2 日起，晚市更主打長...",
+    "link": "https://www.runhotel.hk/harbour-plaza-metropolis-senzuru-japanese-buffet/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "歷山酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【歷山酒店自助餐優惠】週末自助午餐買兩位成人送一位小童！自助午餐人均 HK$263，自助晚餐人均 HK$384 起，歎龍蝦、蟹腳及花膠",
+    "desc": "北角歷山酒店 Café A 歷山餐廳推出新一輪自助餐優惠，週末自助午餐買兩位成人送一位小童，三人只需 HK$790，平均每位約 HK$263；週末自助晚餐同樣有買兩位成人送一位小童優惠，三人 HK$1,153 起，平均每位約 HK$384 起！餐廳由 2027...",
+    "link": "https://www.runhotel.hk/hotel-alexandra-cafe-a-seafood-buffet-offer/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "九龍",
+    "brand": "九龍海逸君綽酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【九龍海逸君綽酒店海雲天優惠】120 分鐘海鮮點心半自助放題人均 HK$216 起！每位一份龍蝦鮑魚海鮮盆、任食片皮鴨及 15 款點心",
+    "desc": "紅磡九龍海逸君綽酒店中菜廳「海雲天」於 KKday 推出年底終極優惠，120 分鐘海鮮點心半自助放題，平日午市兩位 HK$432，平均每位 HK$216；晚市兩位 HK$582，平均每位 HK$291！每位賓客均可享一份龍蝦鮑魚海鮮盆，再任點 15 款點心及 ...",
+    "link": "https://www.runhotel.hk/harbour-grand-kowloon-harbour-kitchen-dim-sum-buffet/",
+    "expire": "2027-02-28"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "北角海逸酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【北角海逸酒店自助餐優惠】自助餐買一送一！自助早午餐人均 HK$293、自助晚餐人均 HK$455，歎龍蝦蟹饌，另有 KITKAT® 聯乘下午茶買一送一",
+    "desc": "北角海逸酒店推出 2027 年 1 至 2 月餐飲優惠，自助早午餐及自助晚餐均可享成人買一送一優惠！全新東南亞主題自助早午餐人均 HK$293，自助晚餐人均 HK$455，歎新加坡黑胡椒炒龍蝦、泰式咖喱炒蟹、鱈場蟹腳及多款東南亞美食，更可無限暢飲指定餐酒及啤酒...",
+    "link": "https://www.runhotel.hk/harbour-plaza-north-point-buffet-afternoon-tea-offer/",
+    "expire": "2027-02-28"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "美麗華酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【美麗華酒店自助餐優惠】Yamm 自助午餐及晚餐齊齊買一送一！午餐人均 HK$299、晚餐人均 HK$491，2027 年 1 月適用！",
+    "desc": "美麗華酒店 Yamm 加推自助晚餐買一送一優惠喇！預訂自助午餐，兩位只需 HK$598，平均每位 HK$299；自助晚餐買一送一亦只需 HK$982，平均每位 HK$491！優惠適用於 2027 年 1 月 2 日至 31 日指定日子，新一年想約朋友或家人食酒...",
+    "link": "https://www.runhotel.hk/yamm-the-mira-hong-kong-buffet/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "香港逸東酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【香港逸東酒店自助餐優惠】買一送一！普慶餐廳自助晚餐人均 HK$477，任食生蠔、蟹腳及片皮鴨，每位送龍蝦尾及花膠扒！",
+    "desc": "香港逸東酒店普慶餐廳（The Astor）自助晚餐買一送一快閃優惠已經開賣喇！兩位只需 HK$954，平均每位只需 HK$477！優惠適用於 2027 年 1 月 1 日至 31 日，而餐廳更將於 1 月 4 日起推出全新「香港 Found 尋味」主題自助餐，...",
+    "link": "https://www.runhotel.hk/eaton-hk-the-astor-buffet/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "歷山酒店",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【歷山酒店春季月租優惠】每 30 晚 HK$16,500 起　近炮台山站、包 Wi-Fi 及每星期兩次 客房清潔　早鳥享 HK$500 餐飲消費額",
+    "desc": "下年有長租需要，可以 ( 閱讀更多 ) The post 【歷山酒店春季月租優惠】每 30 晚 HK$16,500 起 近炮台山站、包 Wi-Fi 及每星期兩次 客房清潔 早鳥享 HK$500 餐飲消費額 first appeared on RunHotel ...",
+    "link": "https://www.runhotel.hk/alexandra-long-stay-spring/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "永安旅遊",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【永安旅遊推廣碼】機票 / 酒店 / 自由行套票最新折扣 (包含信用卡推廣碼)",
+    "desc": "Runhotel 整理好最新永安旅遊推廣碼，黎緊想經永安訂酒店或機票記得先係度睇睇有冇啱用嘅 Code。 The post 【永安旅遊推廣碼】機票 / 酒店 / 自由行套票最新折扣 (包含信用卡推廣碼) first appeared on RunHotel 搵...",
+    "link": "https://www.runhotel.hk/wingon-travel-discount-code",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "萬寧",
+    "source": "JetsoToday 今日著數",
+    "title": "萬寧一日出位價優惠｜澳至尊至尊靈芝買2件平均 $284 件（1月1日）",
+    "desc": "【購物】全城瘋搶！澳至尊至尊靈芝一日出位價 #萬寧 #Mannings #至尊靈芝🍄 全城瘋搶【至尊靈芝】出位價！🥳睇吓大家平時搶得幾瘋狂？！🛒個個都大手入貨！💯%真人用家實證、極力推薦！🔥有效改善睡眠、抗疲勞🔥、抗衰老🔥！⭐99%受訪者認同功效顯著！⭐ 7日...",
+    "link": "https://www.jetsotoday.com/ausupreme-20270101/",
+    "expire": "2027-01-01"
+  },
+  {
+    "cat": "food",
+    "dist": "全港通用",
+    "brand": "foodpanda",
+    "source": "JetsoToday 今日著數",
+    "title": "foodpanda 節日聖誕大放送｜享低至55折、送豐富獎品同優惠券",
+    "desc": "【飲食】foodpanda 節日優惠兼巨獎等緊你！即日起至2027年1月1日期間，輸入 PANDADEAL 參加聖誕大放送^，再享低至55折！頭500名累積最多訂單 (任何外送、自取或生活百貨訂單滿$150），更可以攞走以下豐富獎品同優惠券！🎁嗌得越多，越易攞...",
+    "link": "https://www.jetsotoday.com/foodpanda-pandadeal-20270101/",
+    "expire": "2027-01-01"
+  },
+  {
+    "cat": "game",
+    "dist": "港島",
+    "brand": "香港情報",
+    "source": "JetsoToday 今日著數",
+    "title": "【南豐紗廠好去處】茶記百科1:1水吧體驗！著伙記制服打卡玩遊戲",
+    "desc": "【玩樂】☕️ 經典《茶記百科》實景「水吧」互動遊戲登陸南豐紗廠！🍞 早前於AIRSIDE廣受歡迎的《茶記百科》實景「水吧」互動遊戲，即日起正式移師南豐紗廠！這個三米長的「水吧」裝置，將茶餐廳的靈魂樞紐 1:1 完美還原 🥤。大家可以親身走進這個炮製經典「常餐」...",
+    "link": "https://www.jetsotoday.com/the-mills-cha-chaan-teng-20270228/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "activity",
+    "dist": "全港通用",
+    "brand": "環保署",
+    "source": "JetsoToday 今日著數",
+    "title": "環保署2026-27天然聖誕樹回收計劃｜環保站回收聖誕樹免費送小禮品",
+    "desc": "【免費】屋企今年買咗真嘅天然聖誕樹，聖誕過後唔好就咁掉入垃圾站！環境保護署推出「2026-27天然聖誕樹回收計劃」，2027年1月7日至1月11日，市民可將天然聖誕樹送去中央收集站Y‧PARK［林‧區］或者全港16個地區收集站回收，收集到嘅聖誕樹會轉化成種植同...",
+    "link": "https://www.jetsotoday.com/epd-xmas-tree-20270111/",
+    "expire": "2027-01-11"
+  },
+  {
+    "cat": "activity",
+    "dist": "全港通用",
+    "brand": "始創中心",
+    "source": "JetsoToday 今日著數",
+    "title": "始創中心「DINDONG聖誕魔幻夢樂園」集印章換領限量版癲噹主題禮品",
+    "desc": "【免費】始創中心「DINDONG聖誕魔幻夢樂園」奇幻登場！今個聖誕，最呆萌嘅「癲噹」魔術師帶埋佢嘅可愛小夥伴即將登陸始創中心🥳！商場破天荒化身成魔法世界，為大家呈獻全港首個「DINDONG聖誕魔幻夢樂園」🎄✨！準備好展開一場如夢似幻嘅奇妙旅程未？馬上為你帶來最...",
+    "link": "https://www.jetsotoday.com/pioneer-centre-20270117/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "MTR Mobile",
+    "source": "JetsoToday 今日著數",
+    "title": "MTR Mobile 港鐵即時賞答案 送 MTR 積分（1月逢星期一、三、五）",
+    "desc": "【免費】•1月1日即時賞答案（B），即按「立即兌換」並提交已預設推廣代碼 NewYearBhutan，即可獲贈 20 MTR 積分！ MTR分獎賞計劃為期多久？ 由2026年11月1日至2027年4月30日為是次MTR分獎賞計劃嘅推廣期。成功登記MTR Mob...",
+    "link": "https://www.jetsotoday.com/mtr-mobile-202701/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "Meyer 美亞廚具",
+    "source": "JetsoToday 今日著數",
+    "title": "Meyer 美亞廚具聖誕優惠｜精選廚具低至2折",
+    "desc": "【購物】Meyer 美亞廚具「鍋」心聖誕由你「煮」｜精選廚具節日盛惠！MEYER 12 月聖誕優惠正式登場！多款精選廚具以節日限定價發售，同場推出迪士尼系列超值加購及滿額禮遇，輕鬆入手心水廚具及聖誕好禮！即睇今期聖誕雙重禮遇！ ✨ 【滿 $200 專享 ‧ +...",
+    "link": "https://www.jetsotoday.com/meyer-xmas-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "免費參加文武別苑傳統",
+    "source": "JetsoToday 今日著數",
+    "title": "免費參加文武別苑傳統韻味手作工作坊",
+    "desc": "【免費】今個2月，文武別苑為大家精心準備咗風格各異、既有傳統韻味又充滿生活感嘅手作工作坊。總有一款啱你心水！快啲睇下今期有咩精彩推介啦！每個工作坊名額有限，期待喺文武別苑見到大家！名額有限，立即報名！ 1. 宋錦珍珠扇：宋錦被譽為「錦繡之冠」，質感細膩又有光澤...",
+    "link": "https://www.jetsotoday.com/manmolounge-202701/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "譚仔三哥米線冬日巡禮",
+    "source": "JetsoToday 今日著數",
+    "title": "譚仔三哥米線冬日巡禮｜兩大限定套餐優惠（至1月7日）",
+    "desc": "【飲食】譚仔三哥米線冬日巡禮！兩大限定套餐優惠！無論一個人獨食👤 抑或同摯親共享👥 嚟三哥開餐，一樣可以歎住過冬👉🏻 🗓️即日起至2027年1月7日「冬日巡禮」限定推出兩大優惠套餐*！今個冬天，周圍去玩之餘，巡遍全港三哥享受「冬日巡禮」啦！ ❄️ 冬日巡禮1人...",
+    "link": "https://www.jetsotoday.com/tamsnoodle-20270107/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "SOGO 崇光百貨浪",
+    "source": "JetsoToday 今日著數",
+    "title": "SOGO 崇光百貨浪漫飄雪迎聖誕｜免費換領每週限定迪士尼貼紙",
+    "desc": "【免費】SOGO 崇光百貨浪漫飄雪迎聖誕🎄｜相約崇光共度夢幻佳節✨換領每週限定迪士尼貼紙🎁！聖誕啦🔔✨！無論你想同摯愛感受濃厚節日氣氛、打卡影靚相，定係為身邊人挑選心水聖誕禮物，崇光銅鑼灣店及啟德店都已經準備好陪你迎接一個充滿驚喜嘅浪漫聖誕💖！想喺香港都親眼見...",
+    "link": "https://www.jetsotoday.com/sogo-xmas-magical-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "聖誕回收賞｜回收零食",
+    "source": "JetsoToday 今日著數",
+    "title": "聖誕回收賞｜回收零食袋免費換領限定薯蛋頭先生食物盒！即睇換領步驟",
+    "desc": "【免費】環保迷必睇！沙田中心・沙田廣場及KOLOUR 千色匯聯乘 The Loops Hong Kong 推出「『薯』盡其用回收站」，即日起至 2027 年 1 月 3 日，H COINS 會員帶洗淨晾乾嘅塑膠或鋁箔零食包裝到商場禮賓部回收並追蹤社交平台，即免...",
+    "link": "https://www.jetsotoday.com/h-coins-the-loops-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "ORIX歐力士「客戶",
+    "source": "JetsoToday 今日著數",
+    "title": "ORIX歐力士「客戶心聲」問卷調查免費換領限量版歐力士利是封",
+    "desc": "【免費】🧧 分享心聲 與ORIX歐力士共賀羊年！您的意見對ORIX歐力士十分重要！完成「客戶心聲」問卷調查，即可換領限量版歐力士利是封乙份（每份包含單一款式利是封20個）。感謝您一直以來的支持。您的心聲，是ORIX歐力士進步的動力。利是封數量有限，先到先得，換...",
+    "link": "https://www.jetsotoday.com/orix-survey-202612/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "永年士多會員優惠｜招",
+    "source": "JetsoToday 今日著數",
+    "title": "永年士多會員優惠｜招牌食神麵第二份半價、永年金牌大碗麵®買一送一",
+    "desc": "【飲食】又到聖誕🎄 #永年會員2連減！💫晚上6點開始😌唔使捕住4至6，唔使搶券！用永年APP到收銀處使用優惠券，未做會員嘅就立即去做一樣有券，下載永年APP拎高達$220迎新禮！堂食或外賣都得，齊齊歡度佳節！ 💥 即日起至12月30日：招牌食神麵 連凍或熱飲 ...",
+    "link": "https://www.jetsotoday.com/wingninnoodle-20270101/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "Starbucks聖",
+    "source": "JetsoToday 今日著數",
+    "title": "Starbucks聖誕節日限定飲品｜聖誕薄荷朱古力咖啡、提拉米蘇醇香+拖肥果仁系列",
+    "desc": "【飲食】Starbucks 聖誕節日限定飲品隆重登場！全新提拉米蘇醇香系列領銜，特濃咖啡配上絲滑提拉米蘇忌廉奶蓋與手指餅！同場加映棉花糖麻糬、聖誕薄荷朱古力及經典拖肥果仁脆趣鮮系列！即日起 Starbucks Rewards 會員親臨分店購買任何大杯裝（Gra...",
+    "link": "https://www.jetsotoday.com/starbucks-season-202611/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "屈臣氏防騙提示｜認住",
+    "source": "JetsoToday 今日著數",
+    "title": "屈臣氏防騙提示｜認住藍剔官方帳號！切勿點擊假冒連結",
+    "desc": "【資訊】網路經常出現假冒屈臣氏優惠專頁及帳戶！屈臣氏提醒大家提高警覺，切勿隨便點擊不明來歷連結，保護個人資料！記得認住官方帳號旁邊嘅「藍剔✔️」認證！即刻 Follow 官方 Channel 掌握最新獨家優惠與正貨防騙資訊！如有疑問或查詢，請發送 WhatsA...",
+    "link": "https://www.jetsotoday.com/watsons-account-202611/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "Avo 保險「你嘅夢",
+    "source": "JetsoToday 今日著數",
+    "title": "Avo 保險「你嘅夢幻滑雪假期」有獎遊戲贏 $150 Avo 旅遊保禮券",
+    "desc": "【免費】#有獎遊戲🎁 創作「你嘅夢幻滑雪假期」⛷️❄️ 贏 $150 Avo 旅遊保禮券！外遊滑雪季正式開鑼！相信唔少朋友已經執好行李，準備飛去日韓，甚至歐洲過一個白色假期 🏂✨！無論你想體驗頂級粉雪、挑戰浪漫夜滑，定係滑完雪即刻浸個露天溫泉~ 出發前有 Av...",
+    "link": "https://www.jetsotoday.com/avo-game-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "豐澤免費送限量聖誕扣",
+    "source": "JetsoToday 今日著數",
+    "title": "豐澤免費送限量聖誕扣針｜向店員查詢即有機會免費拎！",
+    "desc": "【免費】Fortress 豐澤最啱禮🎁 嚟豐澤拎限量聖誕扣針🎄！🎄今個聖誕嚟豐澤行街買禮物，記得留意店員條頸👀！睇下職員證頸帶上有冇可愛聖誕扣針⛄！只要主動向佩戴聖誕扣針嘅店員查詢，就有機會免費獲得扣針一個啦🫶🏻，可愛聖誕扣針數量有限🥰，送完即止！ 更多聖誕禮...",
+    "link": "https://www.jetsotoday.com/fortress-pin-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "AIRSIDE「聖誕",
+    "source": "JetsoToday 今日著數",
+    "title": "AIRSIDE「聖誕市集」Schweppes® Taste Bar 流動品味吧免費領取特調汽水",
+    "desc": "【免費】AIRSIDE「聖誕市集」正式開幕！🎄一連4個週末 7大限定體驗登場！就到聖誕佳節，AIRSIDE「聖誕市集」率先登陸地下露天廣場，一連四個週末，七個限定體驗陪大家開派對！立即約齊親友到 AIRSIDE 地下露天廣場見！🙌🎄 🎯 「Pixar 聖誕遊樂...",
+    "link": "https://www.jetsotoday.com/airside-schweppes-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "新一期港鐵MTR分｜",
+    "source": "JetsoToday 今日著數",
+    "title": "新一期港鐵MTR分｜搭車$1賺5分！換免費車程+商場禮券攻略",
+    "desc": "【免費】搭車消費又可以換免費車程啦！新一期 MTR 分推廣即日正式開始（至 2027 年 4 月 30 日）！不論係搭港鐵、去 14 個港鐵商場或過千間車站商店買嘢，隨時隨地都可以用 MTR Mobile 輕鬆賺分，換盡豐富獎賞！ 💡 輕鬆賺分 4 大攻略！ ...",
+    "link": "https://www.jetsotoday.com/mtr-mobile-points-20270430/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "SK-II LXP ",
+    "source": "JetsoToday 今日著數",
+    "title": "SK-II LXP 黃金奇蹟金韻香癒所擴香石工作坊送LXP面霜 2g 體驗裝",
+    "desc": "【購物】預約太古城中心 SK-II LXP 黃金奇蹟金韻香癒所擴香石工作坊！您將會化身為匠人，體驗SK-II的匠心工藝，製作屬於您的金韻擴香石，探索LXP 黃金奇蹟系列的獨特療癒香氣；並即享LXP面霜 2g 體驗裝 （價值 $179）* ，工作坊後更可解鎖專屬...",
+    "link": "https://www.jetsotoday.com/lxp-event-cityplaza-20270131/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "LV非凡之旅展覽香港",
+    "source": "JetsoToday 今日著數",
+    "title": "LV非凡之旅展覽香港｜K11 MUSEA免費預約睇展覽、同場設有限定朱古力專門店",
+    "desc": "【免費】尖沙咀藝術時尚打卡必去！Louis Vuitton路易威登於 K11 MUSEA「香港 LV The Place」呈獻《非凡之旅》展覽，橫跨 11 個沉浸式展廳回顧品牌 170 多年旅遊藝術與卓越工藝，同場設咖啡店、朱古力專門店及香港限定系列，立即預約...",
+    "link": "https://www.jetsotoday.com/lv-the-place-2026/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "【施政報告2026】",
+    "source": "JetsoToday 今日著數",
+    "title": "【施政報告2026】新生嬰兒獎勵金加碼！生第二胎即領$3萬",
+    "desc": "【資訊】鼓勵生育🧩 為進一步推動生育友善環境，《行政長官 2026 年施政報告》加推 11 項「組合拳」措施，包括延長新生嬰兒獎勵金計劃 3 年，以及把2026年 9 月 16 日或以後喺香港出生嘅第二名或排序更後子女嘅獎勵金提高至 3 萬元，以鼓勵家庭生育多...",
+    "link": "https://www.jetsotoday.com/new-born-baby-bonus-2026/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "香港國際機場消費每滿",
+    "source": "JetsoToday 今日著數",
+    "title": "香港國際機場消費每滿$300免費換領香港特色香氣罐（至1月3日）",
+    "desc": "【購物】香港國際機場佳節「香」味傳情 💖 免費換領香港特色香氣罐，印製專屬祝福！🎁今個佳節，讓「香」味傳情！香港國際機場精選三款香港特色香氣：標誌性的機場香氣、充滿懷舊情懷的菠蘿包香氣，以及白蘭花的淡雅芬芳，讓您細味這城市的獨特魅力！ 🎁 免費換領香港特色香氣...",
+    "link": "https://www.jetsotoday.com/hkia-scent-can-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "萬寧 61 間門市免",
+    "source": "JetsoToday 今日著數",
+    "title": "萬寧 61 間門市免費皮膚分析｜獨家韓國醫美技術 3分鐘驗18項指標！",
+    "desc": "【免費】萬寧獨家引進韓國醫美級同款皮膚分析技術！3 分鐘免費量度水份、皮脂、毛孔、暗粒等 18 項肌膚指標！全港 61 間門市提供免費服務，美容顧問 1 對 1 解讀報告並量身推薦護膚品！告別盲目護膚，即刻點擊預約門市免費體驗！ #萬寧 #皮膚分析 #肌膚檢測...",
+    "link": "https://www.jetsotoday.com/mannings-assessment-2026/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "石籬新花店開張免費送",
+    "source": "JetsoToday 今日著數",
+    "title": "石籬新花店開張免費送花｜「屏麗花徑」1月5日開幕！首7日到店免費拎花束",
+    "desc": "【免費】🌸 GRAND OPENING｜屏麗花徑 5.1.2027 🌸 石籬街坊，屏麗花徑嚟啦！「屏麗花徑」將於2027年1月5日（星期二）正式開張。為多謝街坊支持，開張首7日（1月5日至1月11日）到店，免費送花束一束🎉！禮品為玫瑰花束（5支）或繡球花束，隨...",
+    "link": "https://www.jetsotoday.com/pinglaiflowerpath-20270111/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "Mannings 萬",
+    "source": "JetsoToday 今日著數",
+    "title": "Mannings 萬寧個人護理產品買3件滿$99送AXE Plus 抗菌除噏洗衣液1L",
+    "desc": "【購物】萬寧多款優惠keep住送比你😍！做個精明消費者！即刻睇吓呢期有咩產品優惠，錫自己多一啲！即刻入手心水產品！個人護理產品△👉🏻買3件滿$99†送AXE Plus 抗菌除噏洗衣液1L、精選女性衛生護理用品👉🏻買1送1▲、買滿$128†送李錦記海皇XO醬(漁...",
+    "link": "https://www.jetsotoday.com/mannings-gwp-20270101/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "啟德AIRSIDE免",
+    "source": "JetsoToday 今日著數",
+    "title": "啟德AIRSIDE免費尋寶｜集齊4個Pixar角色印花免費換40週年限定貼紙",
+    "desc": "【免費】全城尋寶！Pixar角色驚喜現身AIRSIDE！各位Pixar粉絲請注意！一眾超人氣Pixar角色已經偷偷藏身於AIRSIDE的各個角落，準備好和大家大玩「捉迷藏」啦！今個冬日，快點相約朋友或家人來到啟德AIRSIDE，展開一場充滿童趣的奇妙尋寶之旅。...",
+    "link": "https://www.jetsotoday.com/nf-touch-pixar-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "V Mart 維園市",
+    "source": "JetsoToday 今日著數",
+    "title": "V Mart 維園市集｜2027元旦嘉年華集印換領棉花糖、禮物（1/1-3/1）",
+    "desc": "【免費】V Mart 維園市集｜2027元旦嘉年華約定你🎉！由 2025 年 11 月至今，V Mart 維園市集一直溫暖相伴大家走過這一年多的時光，衷心多謝每一位入場支持嘅朋友！喺呢度亦預祝大家新年快樂！❤️ 踏入 2027 年，第5.8期亦係最後一期維園市...",
+    "link": "https://www.jetsotoday.com/v-mart-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "布藝花品牌Flora",
+    "source": "JetsoToday 今日著數",
+    "title": "布藝花品牌Floravale進駐K11 MUSEA！期間限定店親手組合永恆花束",
+    "desc": "【玩樂】送禮同家居佈置必逛！全新布藝花設計品牌 Floravale 由 2026 年 11 月 16 日至 2027 年 2 月 15 日於尖沙咀 K11 MUSEA 開設首個溫室花園主題期間限定店，獨家線下發售可長久保存嘅手工布藝花，更可親手挑選花材組合專屬...",
+    "link": "https://www.jetsotoday.com/floravale-a-new-design-20270215/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "MegaBox 開運",
+    "source": "JetsoToday 今日著數",
+    "title": "MegaBox 開運金喵迎新歲｜6米高「開運金喵」消費滿額免費換領限量開運御守",
+    "desc": "【玩樂】MegaBox 開運金喵迎新歲！新一年，金喵駕到！😻 2027年1月16日至2月14日，6米高「開運金喵」將矚目登陸 L18 Mega Sky 空中花園，陪大家喺270度無敵維港景致前打卡影開運靚相✨，招財納福迎新歲！打卡換領限量開運御守！「開運金喵」...",
+    "link": "https://www.jetsotoday.com/megabox-omamori-20270131/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "昂坪360港味聖誕之",
+    "source": "JetsoToday 今日著數",
+    "title": "昂坪360港味聖誕之旅｜港人來回纜車半價！集印免費換奶茶及鎖匙扣！",
+    "desc": "【玩樂】聖誕大嶼山好去處全攻略！昂坪360聯乘黑白®由 2026 年 11 月 3 日至 2027 年 1 月 10 日舉辦「港味聖誕之旅」，香港居民享來回纜車（一程水晶及一程標準車廂）半價優惠，週末及聖誕期間集印更免費送黑白®奶茶及鎖匙扣！ 今個冬日想搵一個...",
+    "link": "https://www.jetsotoday.com/np360-xmas-20270101/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "香港航空「2027 ",
+    "source": "JetsoToday 今日著數",
+    "title": "香港航空「2027 率先起飛」限時優惠精選航線低至82折",
+    "desc": "【玩樂】2027 率先起飛！新一年，晴空萬里，準備起飛。香港航空「2027 率先起飛 Take Off Sale」帶來精選航線低至 82 折*優惠，讓你早著先機為新一年的旅程籌劃更餘裕！新一年一齊迎向新視野、展開新旅程，無論下一站去邊，都記得抬頭微笑，享受沿途...",
+    "link": "https://www.jetsotoday.com/hong-kong-airlines-sale-20270127/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "港鐵MTR Mobi",
+    "source": "JetsoToday 今日著數",
+    "title": "港鐵MTR Mobile減碳賞專區｜行路、影相回收賺CW分換MTR分及獎賞",
+    "desc": "【免費】港鐵乘車及日常環保賺分攻略！MTR Mobile 全新推出「減碳賞」賺分專區，完成步行挑戰、影相回收等指定減碳任務即可賺取 CW 分，並轉換成 MTR 分換領精彩獎賞，同場設減碳地圖一鍵搜尋附近回收點及可回收物類別！ 平時行路返工或者做環保回收都可以順...",
+    "link": "https://www.jetsotoday.com/mtr-mobile-carbon-wallet-2026/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "KFC「肯！抵 De",
+    "source": "JetsoToday 今日著數",
+    "title": "KFC「肯！抵 Deal」期間限定蝦蝦醬滑蛋貝果配熱飲$27",
+    "desc": "【飲食】辛苦咗成個 2026 年，KFC 陪你蝦蝦笑住跨年！今年壓軸嘅「肯！抵 Deal」帶嚟全新滋味！即日起至2027年1月10 號，$27就歎到全新 #期間限定蝦蝦醬滑蛋貝果配熱飲🥯☕！橫跨 2026 同 2027 ，陪你由早餐開始笑住迎接新一年！📅 即日...",
+    "link": "https://www.jetsotoday.com/kfc-haha-20270110/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "CosMart 20",
+    "source": "JetsoToday 今日著數",
+    "title": "CosMart 2027 新會員迎新禮遇｜免費送Venchi 迷你薄片巧克力禮盒",
+    "desc": "【免費】Happy New Year 2027！多謝大家過去一年對 Cosmart 嘅支持！新一年，CosMart準備好一連串精彩會員禮遇送畀大家，一齊開心展開 2027！只要下載 Cosmart App 並免費登記成為新會員，即有機會獲得迎新禮遇*！🎁 20...",
+    "link": "https://www.jetsotoday.com/cosmart-venchi-202701/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
     "dist": "全港通用",
     "brand": "January 2027 Video Game Releases",
     "source": "Steam 官方特賣情報",
