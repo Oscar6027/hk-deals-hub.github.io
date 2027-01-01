@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="zh-HK">
 <head>
@@ -47,17 +46,17 @@
   .gbtn { background: var(--p); color: #fff; text-decoration: none; padding: 5px 11px; border-radius: 6px; font-size: 0.8rem; font-weight: bold; }
   .cbtn { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 5px 9px; border-radius: 6px; cursor: pointer; font-size: 0.8rem; }
   body.in-b { padding-bottom: 58px; overflow: hidden; }
-  .mode-b { height: calc(100dvh - 245px); overflow-y: scroll; scroll-snap-type: y mandatory; background: #050b18; }
-  .rcard { height: calc(100dvh - 245px); scroll-snap-align: start; scroll-snap-stop: always; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px 68px 22px 16px; color: #fff; background: radial-gradient(circle at top right, #1e3a8a, #081229 70%); overflow: hidden; }
+  .mode-b { height: calc(100dvh - 305px); overflow-y: scroll; scroll-snap-type: y mandatory; background: #050b18; }
+  .rcard { height: calc(100dvh - 305px); scroll-snap-align: start; scroll-snap-stop: always; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 14px 68px 18px 16px; color: #fff; background: radial-gradient(circle at top right, #1e3a8a, #081229 70%); overflow: hidden; }
   .rbg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.32; }
   .rov { position: absolute; inset: 0; background: linear-gradient(to top, rgba(5,11,24,0.97) 30%, rgba(5,11,24,0.35) 85%); }
   .rcnt { position: relative; z-index: 2; }
-  .rtitle { font-size: 1.18rem; font-weight: 800; line-height: 1.35; margin: 8px 0; }
-  .rdesc { font-size: 0.86rem; color: rgba(255,255,255,0.85); margin-bottom: 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-  .rcta { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: 8px 18px; border-radius: 20px; font-weight: 700; font-size: 0.86rem; }
-  .rside { position: absolute; right: 12px; bottom: 22px; z-index: 3; display: flex; flex-direction: column; gap: 14px; align-items: center; }
+  .rtitle { font-size: 1.12rem; font-weight: 800; line-height: 1.32; margin: 6px 0; }
+  .rdesc { font-size: 0.84rem; color: rgba(255,255,255,0.85); margin-bottom: 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .rcta { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: 8px 18px; border-radius: 20px; font-weight: 700; font-size: 0.85rem; }
+  .rside { position: absolute; right: 12px; bottom: 18px; z-index: 3; display: flex; flex-direction: column; gap: 12px; align-items: center; }
   .ract { display: flex; flex-direction: column; align-items: center; gap: 3px; background: none; border: none; color: #fff; cursor: pointer; font-size: 0.7rem; }
-  .rcir { width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; }
+  .rcir { width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; }
   .rcir.liked { background: rgba(225,29,72,0.9); }
   .bnav { position: fixed; bottom: 0; left: 0; right: 0; height: 58px; background: #fff; border-top: 1px solid #cbd5e1; display: flex; z-index: 30; }
   .nitem { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: none; border: none; color: #64748b; font-size: 0.72rem; font-weight: 600; cursor: pointer; }
@@ -155,6 +154,7 @@ let user = localStorage.getItem('j_user') || getC('j_user') || 'Oscar';
 const getFavs = () => { try { return JSON.parse(localStorage.getItem('j_fav_' + user) || getC('j_fav_' + user) || '[]'); } catch { return []; } };
 const togFav = link => { let f = getFavs(); f = f.includes(link) ? f.filter(x => x !== link) : [link, ...f]; const s = JSON.stringify(f); localStorage.setItem('j_fav_' + user, s); setC('j_fav_' + user, s); render(); };
 const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt !== undefined) e.innerText = txt; return e; };
+
 function syncUI() {
   const t = L[lang];
   document.getElementById('t-title').innerText = t.title;
@@ -178,17 +178,16 @@ async function load() {
   try {
     const res = await fetch('deals.json?t=' + Date.now());
     data = await res.json();
-    const today = new Date().toISOString().split('T')[0];
+    const today = new Date().toISOString().slice(0, 10);
     const valid = new Set(data.filter(d => d.expire >= today && d.link).map(d => d.link));
     const clean = JSON.stringify(getFavs().filter(l => valid.has(l)));
     localStorage.setItem('j_fav_' + user, clean); setC('j_fav_' + user, clean);
     render();
   } catch { document.getElementById('list').innerHTML = '<div class="empty">載入失敗，請重新整理</div>'; }
 }
-
 function render() {
   if (navTab === 'set') return;
-  const t = L[lang], today = new Date().toISOString().split('T')[0], ms = new Date(today).getTime();
+  const t = L[lang], today = new Date().toISOString().slice(0, 10), ms = new Date(today).getTime();
   const list = document.getElementById('list'), favs = getFavs();
   const listData = data.filter(i => i.link && i.expire >= today && (navTab === 'fav' ? favs.includes(i.link) : (cat === 'all' || i.cat === cat)) && (dist === 'all' || i.dist === dist) && (!kw || (i.title + i.desc + (i.brand || '')).toLowerCase().includes(kw.toLowerCase())));
   document.getElementById('cnt').innerText = t.cnt(listData.length);
@@ -227,6 +226,7 @@ function render() {
     }
   });
 }
+
 document.querySelectorAll('.nitem').forEach(b => b.onclick = () => {
   document.querySelectorAll('.nitem').forEach(x => x.classList.remove('active')); b.classList.add('active');
   navTab = b.dataset.nav; const isSet = navTab === 'set';
@@ -242,7 +242,7 @@ document.getElementById('rbtn').onclick = async () => {
   const b = document.getElementById('rbtn'); b.innerText = '⏳ 同步中...'; await load();
   try {
     const r = await fetch('https://api.rss2json.' + 'com/v1/api.json?rss_url=' + encodeURIComponent('https://www.jetsoclub.' + 'com/feed/'));
-    const d = await r.json(), ex = new Set(data.map(x => x.link)), td = new Date().toISOString().split('T')[0];
+    const d = await r.json(), ex = new Set(data.map(x => x.link)), td = new Date().toISOString().slice(0, 10);
     let add = 0;
     (d.items || []).slice(0, 15).forEach(x => { if (x.link && !ex.has(x.link)) { data.unshift({ cat:'deal', dist:'全港通用', brand:'即時情報', source:'JetsoClub', title:x.title, desc:(x.description||'').replace(/<[^>]+>/g,'').slice(0,70), link:x.link, added:td, expire:'2027-02-28' }); add++; } });
     render(); b.innerText = add ? `✅ 新增 ${add} 條` : '✅ 已是最新';
@@ -253,9 +253,8 @@ document.getElementById('cats').onclick = e => { if (!e.target.dataset.c) return
 document.getElementById('dists').onclick = e => { if (!e.target.dataset.d) return; document.querySelectorAll('#dists .btn').forEach(x => x.classList.remove('active')); e.target.classList.add('active'); dist = e.target.dataset.d; render(); };
 document.getElementById('q').oninput = e => { kw = e.target.value.trim(); render(); };
 document.querySelectorAll('[data-kw]').forEach(c => c.onclick = () => { const q = document.getElementById('q'); q.value = q.value === c.dataset.kw ? '' : c.dataset.kw; kw = q.value; render(); });
-document.getElementById('b-rand').onclick = () => { const td = new Date().toISOString().split('T')[0], p = data.filter(d => d.link && d.expire >= td); if (p.length) { const x = p[Math.floor(Math.random() * p.length)]; if (confirm(`🎲 抽中：\n【${x.brand||'精選'}】${x.title}\n\n按確定打開！`)) window.open(x.link, '_blank'); } };
-document.getElementById('b-brief').onclick = () => { const td = new Date().toISOString().split('T')[0], top = data.filter(d => d.link && d.expire >= td).slice(0, 6); navigator.clipboard.writeText(`📅 ${td} 今日著數精選：\n\n` + top.map((d, i) => `${i+1}. 【${d.brand||'優惠'}】${d.title}\n👉 ${d.link}`).join('\n\n')); alert('已複製家庭早報！'); };
-
+document.getElementById('b-rand').onclick = () => { const td = new Date().toISOString().slice(0, 10), p = data.filter(d => d.link && d.expire >= td); if (p.length) { const x = p[Math.floor(Math.random() * p.length)]; if (confirm(`🎲 抽中：\n【${x.brand||'精選'}】${x.title}\n\n按確定打開！`)) window.open(x.link, '_blank'); } };
+document.getElementById('b-brief').onclick = () => { const td = new Date().toISOString().slice(0, 10), top = data.filter(d => d.link && d.expire >= td).slice(0, 6); navigator.clipboard.writeText(`📅 ${td} 今日著數精選：\n\n` + top.map((d, i) => `${i+1}. 【${d.brand||'優惠'}】${d.title}\n👉 ${d.link}`).join('\n\n')); alert('已複製家庭早報！'); };
 load();
 </script>
 </body>
