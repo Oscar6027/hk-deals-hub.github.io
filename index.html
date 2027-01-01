@@ -2,31 +2,41 @@
 <html lang="zh-HK">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>香港即時著數・情報聚合站</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="生活情報站">
+<meta name="theme-color" content="#0b1938">
+<title>生活著數・情報聚合站</title>
+
+<!-- 內建深海藍漸層＋純白幾何折扣券圖標（瀏覽器與手機主畫面通用） -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23234696'/%3E%3Cstop offset='100%25' stop-color='%23081229'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cpath d='M126 184h260v50a22 22 0 0 0 0 44v50H126v-50a22 22 0 0 0 0-44v-50z' fill='%23ffffff'/%3E%3Ccircle cx='216' cy='228' r='18' fill='%2316306b'/%3E%3Ccircle cx='296' cy='284' r='18' fill='%2316306b'/%3E%3Cpath d='M294 220L218 292' stroke='%2316306b' stroke-width='18' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23234696'/%3E%3Cstop offset='100%25' stop-color='%23081229'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' fill='url(%23g2)'/%3E%3Cpath d='M126 184h260v50a22 22 0 0 0 0 44v50H126v-50a22 22 0 0 0 0-44v-50z' fill='%23ffffff'/%3E%3Ccircle cx='216' cy='228' r='18' fill='%2316306b'/%3E%3Ccircle cx='296' cy='284' r='18' fill='%2316306b'/%3E%3Cpath d='M294 220L218 292' stroke='%2316306b' stroke-width='18' stroke-linecap='round'/%3E%3C/svg%3E">
+
 <style>
-  :root { --primary: #d90429; --bg: #f1f3f5; --card: #ffffff; --text: #1e293b; }
+  :root { --primary: #1d4ed8; --navy-top: #234696; --navy-bot: #081229; --bg: #f1f5f9; --card: #ffffff; --text: #1e293b; }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", sans-serif; }
   body { background: var(--bg); color: var(--text); padding-bottom: 35px; }
-  header { background: var(--primary); color: #fff; padding: 14px 16px; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
-  header h1 { font-size: 1.15rem; margin-bottom: 8px; text-align: center; }
+  header { background: linear-gradient(135deg, var(--navy-top), var(--navy-bot)); color: #fff; padding: 14px 16px; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 10px rgba(8,18,41,0.2); }
+  .brand-header { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 10px; }
+  .app-logo { width: 34px; height: 34px; border-radius: 9px; box-shadow: 0 2px 6px rgba(0,0,0,0.3); flex-shrink: 0; }
+  header h1 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0.5px; }
   .search-box { width: 100%; padding: 9px 14px; border: none; border-radius: 20px; font-size: 0.92rem; outline: none; }
   .tabs, .districts { display: flex; overflow-x: auto; gap: 7px; padding: 9px 14px; background: #fff; border-bottom: 1px solid #e2e8f0; scrollbar-width: none; }
   .tabs::-webkit-scrollbar, .districts::-webkit-scrollbar { display: none; }
   .btn { padding: 5px 13px; border-radius: 16px; border: 1px solid #cbd5e1; background: #fff; font-size: 0.84rem; white-space: nowrap; cursor: pointer; }
   .btn.active { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: bold; }
-  .districts .btn.active { background: #1e293b; border-color: #1e293b; }
+  .districts .btn.active { background: var(--navy-bot); border-color: var(--navy-bot); }
   .status-bar { padding: 8px 14px 0; font-size: 0.78rem; color: #64748b; display: flex; justify-content: space-between; }
   .container { padding: 10px 14px; display: flex; flex-direction: column; gap: 11px; }
   .card { background: var(--card); border-radius: 10px; padding: 13px 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); border-left: 4px solid var(--primary); }
   .tag-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.74rem; margin-bottom: 7px; gap: 6px; }
   .left-tags { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
-  .cat-tag { background: #ffe4e6; color: var(--primary); padding: 2px 7px; border-radius: 4px; font-weight: bold; }
-  .brand-tag { background: #1e293b; color: #fff; padding: 2px 7px; border-radius: 4px; font-weight: bold; }
+  .cat-tag { background: #dbeafe; color: #1e40af; padding: 2px 7px; border-radius: 4px; font-weight: bold; }
+  .brand-tag { background: var(--navy-bot); color: #fff; padding: 2px 7px; border-radius: 4px; font-weight: bold; }
   .dist-tag { color: #475569; white-space: nowrap; }
   .card-title-link { text-decoration: none; color: #0f172a; display: block; margin-bottom: 6px; }
   .card-title-link h3 { font-size: 1.02rem; line-height: 1.4; }
-  .card-title-link:active h3 { color: var(--primary); }
   .card p { font-size: 0.85rem; color: #475569; line-height: 1.45; margin-bottom: 10px; }
   .source-info { font-size: 0.74rem; color: #64748b; margin-bottom: 8px; }
   .footer-row { display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed #e2e8f0; padding-top: 8px; gap: 8px; }
@@ -39,20 +49,35 @@
 <body>
 
 <header>
-  <h1>🇭🇰 香港即時著數・情報聚合</h1>
-  <input type="text" id="searchInput" class="search-box" placeholder="搜尋商戶（如 7-11、大家樂、百佳、Steam...）">
+  <div class="brand-header">
+    <svg class="app-logo" viewBox="0 0 512 512" xmlns="http://w3.org">
+      <defs>
+        <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#2b55b5"/>
+          <stop offset="100%" stop-color="#0b1938"/>
+        </linearGradient>
+      </defs>
+      <rect width="512" height="512" rx="112" fill="url(#headGrad)" stroke="rgba(255,255,255,0.2)" stroke-width="12"/>
+      <path d="M126 184h260v50a22 22 0 0 0 0 44v50H126v-50a22 22 0 0 0 0-44v-50z" fill="#ffffff"/>
+      <circle cx="216" cy="228" r="18" fill="#16306b"/>
+      <circle cx="296" cy="284" r="18" fill="#16306b"/>
+      <path d="M294 220L218 292" stroke="#16306b" stroke-width="18" stroke-linecap="round"/>
+    </svg>
+    <h1>生活著數・情報聚合站</h1>
+  </div>
+  <input type="text" id="searchInput" class="search-box" placeholder="搜尋商戶、美食、遊戲或關鍵字...">
 </header>
 
 <div class="tabs" id="catTabs">
   <button class="btn active" data-cat="all">全部情報</button>
-  <button class="btn" data-cat="food">🍔 美食超市</button>
-  <button class="btn" data-cat="deal">🏷️ 生活購物</button>
-  <button class="btn" data-cat="activity">🎪 香港活動</button>
-  <button class="btn" data-cat="game">🎮 電玩遊戲</button>
+  <button class="btn" data-cat="food">美食超市</button>
+  <button class="btn" data-cat="deal">生活購物</button>
+  <button class="btn" data-cat="activity">精選活動</button>
+  <button class="btn" data-cat="game">電玩遊戲</button>
 </div>
 
 <div class="districts" id="distTabs">
-  <button class="btn active" data-dist="all">全港地區</button>
+  <button class="btn active" data-dist="all">全部地區</button>
   <button class="btn" data-dist="全港通用">全港通用</button>
   <button class="btn" data-dist="九龍">九龍區</button>
   <button class="btn" data-dist="港島">港島區</button>
@@ -65,10 +90,10 @@
   <span>點擊標題或按鈕直達原網頁</span>
 </div>
 
-<div class="container" id="list"><div class="empty">正在同步香港各大著數網最新情報...</div></div>
+<div class="container" id="list"><div class="empty">正在載入最新情報...</div></div>
 
 <script>
-const catNames = { activity: '香港活動', deal: '生活購物', game: '電玩遊戲', food: '美食超市' };
+const catNames = { activity: '精選活動', deal: '生活購物', game: '電玩遊戲', food: '美食超市' };
 let dealsData = [], currentCat = 'all', currentDist = 'all', keyword = '';
 
 async function loadDeals() {
@@ -93,10 +118,10 @@ function render() {
     return true;
   });
 
-  document.getElementById('countText').innerText = `共 ${filtered.length} 條真實情報`;
+  document.getElementById('countText').innerText = `共 ${filtered.length} 條有效情報`;
 
   if (filtered.length === 0) {
-    list.innerHTML = '<div class="empty">暫無符合條件的情報，請嘗試切換分類或關鍵字</div>';
+    list.innerHTML = '<div class="empty">暫無符合條件的情報</div>';
     return;
   }
 
@@ -105,17 +130,17 @@ function render() {
       <div class="tag-row">
         <div class="left-tags">
           <span class="cat-tag">${catNames[item.cat] || '情報'}</span>
-          <span class="brand-tag">🏢 ${item.brand || '香港商戶'}</span>
+          <span class="brand-tag">${item.brand || '精選商戶'}</span>
         </div>
-        <span class="dist-tag">📍 ${item.dist}</span>
+        <span class="dist-tag">${item.dist}</span>
       </div>
       <a class="card-title-link" href="${item.link}" target="_blank" rel="noopener">
         <h3>${item.title} ↗</h3>
       </a>
       <p>${item.desc}</p>
-      <div class="source-info">📰 資料來源：${item.source || '香港著數網'}</div>
+      <div class="source-info">來源：${item.source || '情報站'}</div>
       <div class="footer-row">
-        <span style="font-size:0.75rem;color:#94a3b8;">保留至 ${item.expire}</span>
+        <span style="font-size:0.75rem;color:#94a3b8;">保留至過期：${item.expire}</span>
         <div class="action-group">
           <button class="copy-btn" onclick="copyShare('${item.title.replace(/'/g, "")}', '${item.link}')">複製連結</button>
           <a class="go-btn" href="${item.link}" target="_blank" rel="noopener">查看原文 →</a>
@@ -126,8 +151,8 @@ function render() {
 }
 
 function copyShare(title, link) {
-  navigator.clipboard.writeText(`${title}\n查看詳情：${link}`);
-  alert('已複製標題與原文連結，可直接轉發給家人！');
+  navigator.clipboard.writeText(`${title}\n${link}`);
+  alert('已複製連結！');
 }
 
 document.getElementById('catTabs').addEventListener('click', e => {
