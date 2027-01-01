@@ -1,5 +1,17 @@
 [
   {
+    "cat": "food",
+    "dist": "全港通用",
+    "brand": "Pizza Hut",
+    "source": "JetsoToday 今日著數",
+    "title": "Pizza Hut x 24/7 FITNESS「GYM寶滋味一人餐」免費派發",
+    "desc": "街頭快閃免費派發GYM寶滋味一人餐，$69起",
+    "img": "",
+    "link": "https://www.jetsotoday.com/pizza-hut-gym-20270110/",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
     "cat": "deal",
     "dist": "全港通用",
     "brand": "JetsoToday",
