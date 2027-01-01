@@ -1,5 +1,45 @@
 [
   {
+    "cat": "food",
+    "dist": "九龍",
+    "brand": "香格里拉酒店 Café Kool",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【九龍香格里拉自助餐優惠】Café Kool 買一送一！自助午餐人均 HK$299 起、自助晚餐人均 HK$521 起，歎蛇王芬太史蛇羹、龍蝦及宮崎和牛！",
+    "desc": "九龍香格里拉 Café Kool 咖啡廳再推自助餐買一送一優惠！於 12 月 22 日中午 12 點推出快閃優惠，自助午餐兩位只需 HK$598 起，人均 HK$299 起；自助晚餐兩位只需 HK$1,042 起，人均 HK$521 起，以上價錢已包加一服務費...",
+    "link": "https://www.runhotel.hk/kowloon-shangri-la-cafe-kool-buffet-buy1get1/",
+    "expire": "2027-12-22"
+  },
+  {
+    "cat": "activity",
+    "dist": "線上",
+    "brand": "KKday",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【澳門玩樂優惠】卡丁車、高空飛索只需 HK$22！新濠影滙水上樂園連摩天輪 HK$188，汪汪隊室內遊樂場親子門票 HK$188 起！",
+    "desc": "聖誕、新年打算去澳門玩嘅朋友留意喇！KKday 推出多款澳門景點限時優惠，其中澳門葡京人室內電動卡丁車及高空飛索將於 12 月 22 日傍晚 6 點推出快閃優惠，每位只需 HK$22！另外，新濠影滙室內水上樂園連 8 字形摩天輪套票只需 HK$188，尼克酷玩...",
+    "link": "https://www.runhotel.hk/macau-attraction-deals-202612/",
+    "expire": "2027-12-22"
+  },
+  {
+    "cat": "food",
+    "dist": "港島",
+    "brand": "香港情報",
+    "source": "RunHotel 旅遊餐飲優惠",
+    "title": "【聖誕自助餐2026】12 月 25、26 日仲有位！5 間酒店聖誕自助餐優惠，低至 8 折、買二送二及買二送一小童！",
+    "desc": "聖誕節就快到，仲未訂聖誕大餐？小編為大家整理咗 5 間於 Trip.com 尚有聖誕節訂位選擇的酒店自助餐，部分優惠適用於 12 月 25 日及 26 日，低至 8 折，更有自助晚餐買二送二優惠，四人同行人均只需 HK$462！由龍蝦、帝王蟹腳、魚子醬、香煎鴨...",
+    "link": "https://www.runhotel.hk/christmas-buffet-last-minute-deals-2026/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "3HK & SABON",
+    "source": "JetsoToday 今日著數",
+    "title": "3HK客戶專享﻿免費換領 SABON白茶清韻草本柔滑保濕潤手霜 10ml",
+    "desc": "【免費】3HK﻿ #3客專享 #至你賞 SABON 聖誕雙重驚喜🎄！聖誕送禮🎁，點少得一份香噴噴嘅心意？💕3HK聯同 SABON，為你送上雙重聖誕驚喜！🔔即日起至12月31日，去SABON 門市出示My3 e-ID，即送你白茶清韻草本柔滑保濕潤手霜 10ml。...",
+    "link": "https://www.jetsotoday.com/3hk-sabon-20261231/",
+    "expire": "2027-12-31"
+  },
+  {
     "cat": "game",
     "dist": "線上",
     "brand": "HoYoverse",
