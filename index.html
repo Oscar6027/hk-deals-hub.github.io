@@ -6,23 +6,24 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="生活情報站">
-<meta name="theme-color" content="#0b1938">
+<meta name="theme-color" content="#081229">
 <title>生活著數・情報聚合站</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="image_d26909fc (6).jpg">
-
-<!-- 內建深海藍漸層＋純白幾何折扣券圖標（瀏覽器與手機主畫面通用） -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23234696'/%3E%3Cstop offset='100%25' stop-color='%23081229'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cpath d='M126 184h260v50a22 22 0 0 0 0 44v50H126v-50a22 22 0 0 0 0-44v-50z' fill='%23ffffff'/%3E%3Ccircle cx='216' cy='228' r='18' fill='%2316306b'/%3E%3Ccircle cx='296' cy='284' r='18' fill='%2316306b'/%3E%3Cpath d='M294 220L218 292' stroke='%2316306b' stroke-width='18' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23234696'/%3E%3Cstop offset='100%25' stop-color='%23081229'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' fill='url(%23g2)'/%3E%3Cpath d='M126 184h260v50a22 22 0 0 0 0 44v50H126v-50a22 22 0 0 0 0-44v-50z' fill='%23ffffff'/%3E%3Ccircle cx='216' cy='228' r='18' fill='%2316306b'/%3E%3Ccircle cx='296' cy='284' r='18' fill='%2316306b'/%3E%3Cpath d='M294 220L218 292' stroke='%2316306b' stroke-width='18' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/jpeg" href="image_d26909fc (6).jpg">
 
 <style>
   :root { --primary: #1d4ed8; --navy-top: #234696; --navy-bot: #081229; --bg: #f1f5f9; --card: #ffffff; --text: #1e293b; }
-  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", sans-serif; }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Microsoft YaHei", sans-serif; }
   body { background: var(--bg); color: var(--text); padding-bottom: 35px; }
-  header { background: linear-gradient(135deg, var(--navy-top), var(--navy-bot)); color: #fff; padding: 14px 16px; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 10px rgba(8,18,41,0.2); }
-  .brand-header { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 10px; }
-  .app-logo { width: 34px; height: 34px; border-radius: 9px; box-shadow: 0 2px 6px rgba(0,0,0,0.3); flex-shrink: 0; }
-  header h1 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0.5px; }
+  header { background: linear-gradient(135deg, var(--navy-top), var(--navy-bot)); color: #fff; padding: 12px 14px 14px; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 10px rgba(8,18,41,0.2); }
+  .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .brand-header { display: flex; align-items: center; gap: 9px; }
+  .app-logo { width: 32px; height: 32px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: #1e3a8a; }
+  header h1 { font-size: 1.05rem; font-weight: 700; white-space: nowrap; }
+  .lang-switch { display: flex; background: rgba(255,255,255,0.15); border-radius: 14px; padding: 2px; gap: 2px; flex-shrink: 0; }
+  .lang-btn { background: transparent; border: none; color: rgba(255,255,255,0.8); font-size: 0.74rem; padding: 4px 8px; border-radius: 12px; cursor: pointer; font-weight: 600; }
+  .lang-btn.active { background: #ffffff; color: var(--navy-bot); }
   .search-box { width: 100%; padding: 9px 14px; border: none; border-radius: 20px; font-size: 0.92rem; outline: none; }
   .tabs, .districts { display: flex; overflow-x: auto; gap: 7px; padding: 9px 14px; background: #fff; border-bottom: 1px solid #e2e8f0; scrollbar-width: none; }
   .tabs::-webkit-scrollbar, .districts::-webkit-scrollbar { display: none; }
@@ -51,52 +52,126 @@
 <body>
 
 <header>
-  <div class="brand-header">
-    <svg class="app-logo" viewBox="0 0 512 512" xmlns="http://w3.org">
-      <defs>
-        <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#2b55b5"/>
-          <stop offset="100%" stop-color="#0b1938"/>
-        </linearGradient>
-      </defs>
-      <rect width="512" height="512" rx="112" fill="url(#headGrad)" stroke="rgba(255,255,255,0.2)" stroke-width="12"/>
-      <path d="M126 184h260v50a22 22 0 0 0 0 44v50H126v-50a22 22 0 0 0 0-44v-50z" fill="#ffffff"/>
-      <circle cx="216" cy="228" r="18" fill="#16306b"/>
-      <circle cx="296" cy="284" r="18" fill="#16306b"/>
-      <path d="M294 220L218 292" stroke="#16306b" stroke-width="18" stroke-linecap="round"/>
-    </svg>
-    <h1>生活著數・情報聚合站</h1>
+  <div class="top-bar">
+    <div class="brand-header">
+      <img class="app-logo" src="image_d26909fc (6).jpg" alt="logo">
+      <h1 id="siteTitle">生活著數・情報聚合站</h1>
+    </div>
+    <div class="lang-switch" id="langSwitch">
+      <button class="lang-btn active" data-lang="zh-HK">繁</button>
+      <button class="lang-btn" data-lang="zh-CN">简</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
   </div>
   <input type="text" id="searchInput" class="search-box" placeholder="搜尋商戶、美食、遊戲或關鍵字...">
 </header>
 
 <div class="tabs" id="catTabs">
-  <button class="btn active" data-cat="all">全部情報</button>
-  <button class="btn" data-cat="food">美食超市</button>
-  <button class="btn" data-cat="deal">生活購物</button>
-  <button class="btn" data-cat="activity">精選活動</button>
-  <button class="btn" data-cat="game">電玩遊戲</button>
+  <button class="btn active" data-cat="all" id="tab-all">全部情報</button>
+  <button class="btn" data-cat="food" id="tab-food">美食超市</button>
+  <button class="btn" data-cat="deal" id="tab-deal">生活購物</button>
+  <button class="btn" data-cat="activity" id="tab-activity">精選活動</button>
+  <button class="btn" data-cat="game" id="tab-game">電玩遊戲</button>
 </div>
 
 <div class="districts" id="distTabs">
-  <button class="btn active" data-dist="all">全部地區</button>
-  <button class="btn" data-dist="全港通用">全港通用</button>
-  <button class="btn" data-dist="九龍">九龍區</button>
-  <button class="btn" data-dist="港島">港島區</button>
-  <button class="btn" data-dist="新界">新界區</button>
-  <button class="btn" data-dist="線上">線上平台</button>
+  <button class="btn active" data-dist="all" id="dist-all">全部地區</button>
+  <button class="btn" data-dist="全港通用" id="dist-hk">全港通用</button>
+  <button class="btn" data-dist="九龍" id="dist-kl">九龍區</button>
+  <button class="btn" data-dist="港島" id="dist-hki">港島區</button>
+  <button class="btn" data-dist="新界" id="dist-nt">新界區</button>
+  <button class="btn" data-dist="線上" id="dist-on">線上平台</button>
 </div>
 
 <div class="status-bar">
   <span id="countText">載入中...</span>
-  <span>點擊標題或按鈕直達原網頁</span>
+  <span id="hintText">點擊標題或按鈕直達原網頁</span>
 </div>
 
 <div class="container" id="list"><div class="empty">正在載入最新情報...</div></div>
-
 <script>
-const catNames = { activity: '精選活動', deal: '生活購物', game: '電玩遊戲', food: '美食超市' };
-let dealsData = [], currentCat = 'all', currentDist = 'all', keyword = '';
+const i18n = {
+  "zh-HK": {
+    title: "生活著數・情報聚合站",
+    search: "搜尋商戶、美食、遊戲或關鍵字...",
+    cats: { all: "全部情報", food: "美食超市", deal: "生活購物", activity: "精選活動", game: "電玩遊戲" },
+    dists: { all: "全部地區", "全港通用": "全港通用", "九龍": "九龍區", "港島": "港島區", "新界": "新界區", "線上": "線上平台" },
+    hint: "點擊標題或按鈕直達原網頁",
+    count: n => `共 ${n} 條有效情報`,
+    source: "來源：",
+    expire: "保留至過期：",
+    copy: "複製連結",
+    copied: "已複製連結！",
+    go: "查看原文 →",
+    empty: "暫無符合條件的情報"
+  },
+  "zh-CN": {
+    title: "生活优惠・情报聚合站",
+    search: "搜索商户、美食、游戏或关键字...",
+    cats: { all: "全部情报", food: "美食超市", deal: "生活购物", activity: "精选活动", game: "电玩游戏" },
+    dists: { all: "全部地区", "全港通用": "全港通用", "九龍": "九龙区", "港島": "港岛区", "新界": "新界区", "線上": "线上平台" },
+    hint: "点击标题或按钮直达原网页",
+    count: n => `共 ${n} 条有效情报`,
+    source: "来源：",
+    expire: "保留至过期：",
+    copy: "复制链接",
+    copied: "已复制链接！",
+    go: "查看原文 →",
+    empty: "暂无符合条件的情报"
+  },
+  "en": {
+    title: "Deals & Events Hub",
+    search: "Search brands, food, games or keywords...",
+    cats: { all: "All", food: "Food & Market", deal: "Shopping", activity: "Events", game: "Gaming" },
+    dists: { all: "All Areas", "全港通用": "Territory-wide", "九龍": "Kowloon", "港島": "HK Island", "新界": "New Territories", "線上": "Online" },
+    hint: "Tap title or button to open source",
+    count: n => `${n} active deals`,
+    source: "Source: ",
+    expire: "Valid until: ",
+    copy: "Copy Link",
+    copied: "Link copied!",
+    go: "Open →",
+    empty: "No matching deals found"
+  }
+};
+
+let dealsData = [], currentCat = 'all', currentDist = 'all', keyword = '', currentLang = 'zh-HK';
+const transCache = {};
+
+async function translateText(text, targetLang) {
+  if (targetLang === 'zh-HK' || !text) return text;
+  const key = targetLang + ':' + text;
+  if (transCache[key]) return transCache[key];
+  const pair = targetLang === 'zh-CN' ? 'zh-TW|zh-CN' : 'zh-TW|en';
+  try {
+    const api = "https://mymemory.translated." + "net/get?q=";
+    const res = await fetch(`${api}${encodeURIComponent(text.slice(0, 180))}&langpair=${pair}`);
+    const data = await res.json();
+    const out = data.responseData?.translatedText || text;
+    transCache[key] = out;
+    return out;
+  } catch {
+    return text;
+  }
+}
+
+function applyUILang() {
+  const t = i18n[currentLang];
+  document.getElementById('siteTitle').innerText = t.title;
+  document.getElementById('searchInput').placeholder = t.search;
+  document.getElementById('tab-all').innerText = t.cats.all;
+  document.getElementById('tab-food').innerText = t.cats.food;
+  document.getElementById('tab-deal').innerText = t.cats.deal;
+  document.getElementById('tab-activity').innerText = t.cats.activity;
+  document.getElementById('tab-game').innerText = t.cats.game;
+  document.getElementById('dist-all').innerText = t.dists.all;
+  document.getElementById('dist-hk').innerText = t.dists["全港通用"];
+  document.getElementById('dist-kl').innerText = t.dists["九龍"];
+  document.getElementById('dist-hki').innerText = t.dists["港島"];
+  document.getElementById('dist-nt').innerText = t.dists["新界"];
+  document.getElementById('dist-on').innerText = t.dists["線上"];
+  document.getElementById('hintText').innerText = t.hint;
+}
 
 async function loadDeals() {
   try {
@@ -108,7 +183,8 @@ async function loadDeals() {
   }
 }
 
-function render() {
+async function render() {
+  const t = i18n[currentLang];
   const today = new Date().toISOString().split('T')[0];
   const list = document.getElementById('list');
   const filtered = dealsData.filter(item => {
@@ -120,42 +196,69 @@ function render() {
     return true;
   });
 
-  document.getElementById('countText').innerText = `共 ${filtered.length} 條有效情報`;
+  document.getElementById('countText').innerText = t.count(filtered.length);
 
   if (filtered.length === 0) {
-    list.innerHTML = '<div class="empty">暫無符合條件的情報</div>';
+    list.innerHTML = `<div class="empty">${t.empty}</div>`;
     return;
   }
 
-  list.innerHTML = filtered.map(item => `
-    <div class="card">
-      <div class="tag-row">
-        <div class="left-tags">
-          <span class="cat-tag">${catNames[item.cat] || '情報'}</span>
-          <span class="brand-tag">${item.brand || '精選商戶'}</span>
+  const displayItems = filtered.slice(0, 60);
+  const cards = await Promise.all(displayItems.map(async item => {
+    let title = item.title;
+    let desc = item.desc;
+    let brand = item.brand || '精選商戶';
+    let source = item.source || '情報站';
+    const distLabel = t.dists[item.dist] || item.dist;
+    const catLabel = t.cats[item.cat] || item.cat;
+
+    if (currentLang !== 'zh-HK') {
+      title = await translateText(title, currentLang);
+      desc = await translateText(desc, currentLang);
+    }
+
+    const safeTitle = title.replace(/'/g, "");
+    return `
+      <div class="card">
+        <div class="tag-row">
+          <div class="left-tags">
+            <span class="cat-tag">${catLabel}</span>
+            <span class="brand-tag">${brand}</span>
+          </div>
+          <span class="dist-tag">${distLabel}</span>
         </div>
-        <span class="dist-tag">${item.dist}</span>
-      </div>
-      <a class="card-title-link" href="${item.link}" target="_blank" rel="noopener">
-        <h3>${item.title} ↗</h3>
-      </a>
-      <p>${item.desc}</p>
-      <div class="source-info">來源：${item.source || '情報站'}</div>
-      <div class="footer-row">
-        <span style="font-size:0.75rem;color:#94a3b8;">保留至過期：${item.expire}</span>
-        <div class="action-group">
-          <button class="copy-btn" onclick="copyShare('${item.title.replace(/'/g, "")}', '${item.link}')">複製連結</button>
-          <a class="go-btn" href="${item.link}" target="_blank" rel="noopener">查看原文 →</a>
+        <a class="card-title-link" href="${item.link}" target="_blank" rel="noopener">
+          <h3>${title} ↗</h3>
+        </a>
+        <p>${desc}</p>
+        <div class="source-info">${t.source}${source}</div>
+        <div class="footer-row">
+          <span style="font-size:0.75rem;color:#94a3b8;">${t.expire}${item.expire}</span>
+          <div class="action-group">
+            <button class="copy-btn" onclick="copyShare('${safeTitle}', '${item.link}')">${t.copy}</button>
+            <a class="go-btn" href="${item.link}" target="_blank" rel="noopener">${t.go}</a>
+          </div>
         </div>
       </div>
-    </div>
-  `).join('');
+    `;
+  }));
+
+  list.innerHTML = cards.join('');
 }
 
 function copyShare(title, link) {
   navigator.clipboard.writeText(`${title}\n${link}`);
-  alert('已複製連結！');
+  alert(i18n[currentLang].copied);
 }
+
+document.getElementById('langSwitch').addEventListener('click', e => {
+  if (!e.target.classList.contains('lang-btn')) return;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  e.target.classList.add('active');
+  currentLang = e.target.dataset.lang;
+  applyUILang();
+  render();
+});
 
 document.getElementById('catTabs').addEventListener('click', e => {
   if (!e.target.classList.contains('btn')) return;
@@ -178,6 +281,7 @@ document.getElementById('searchInput').addEventListener('input', e => {
   render();
 });
 
+applyUILang();
 loadDeals();
 </script>
 </body>
