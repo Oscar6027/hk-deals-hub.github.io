@@ -2,6 +2,42 @@
   {
     "cat": "deal",
     "dist": "全港通用",
+    "brand": "Klook",
+    "source": "Klook 活動優惠",
+    "title": "【私人專車接送】香港 – 深圳 六人座MPV - Klook",
+    "desc": "【私人專車接送】香港 – 深圳 六人座MPV Klook",
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PQU5KOVViQldVSE1wdF9oalZ5U0ZXTUdHN3FMb2F3M2d0Uk1hbjktSjN3U1c4Zm1GWGtMUFg4QlNNX2g3VG1uampRMndRbC12T2pPQXNtd0lnQWFRcjEzRzlYcXhjRzZqeFJ5NXBBMFV4cmtLTThaWkRZVmVSNVk?oc=5",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "activity",
+    "dist": "全港通用",
+    "brand": "香港迪士尼樂園",
+    "source": "Klook 活動優惠",
+    "title": "香港迪士尼樂園超級品牌日",
+    "desc": "享受迪士尼樂園品牌特惠",
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Wd1hjdDQ2V0xMcVFLR0ZRSXZmemNPVjJLQ3J5ZG11Xy12MWFoYXV6dnMtWktkczF2bkJZdmJYZXllMDRjbklJYk9sS2U2Z05hNHd0NTdHYWJEZlNiQmVFSXhpTUEyZUhPbmlJ?oc=5",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "KKday",
+    "source": "KKday 玩樂優惠",
+    "title": "香港頂級夜間導賞：露天巴士、維港遊船、港式點心 - KKday",
+    "desc": "香港頂級夜間導賞：露天巴士、維港遊船、港式點心 KKday",
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ockp0MC1ldkFHWFh3dk1IdmZEV0ZpWUxWLWNGcEd3MkNvbjdXTzJrZlRKcWxhX1BEdElqbElFXzBFeEI2eXBKOENwQUxjMGh4aF9ESg?oc=5",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
     "brand": "巴哈姆特電玩情報",
     "source": "巴哈姆特電玩情報",
     "title": "台灣角川公開年度暢銷榜《我在意的對象並不是男人》等作上榜",
