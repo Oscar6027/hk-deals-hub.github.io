@@ -1,5 +1,41 @@
 [
   {
+    "cat": "food",
+    "dist": "全港通用",
+    "brand": "一幻拉麵",
+    "source": "JetsoToday 今日著數",
+    "title": "一幻拉麵學生餐",
+    "desc": "銅鑼灣及新蒲崗分店，全日堂食學生餐$53，免加一包3隻餃子及汽水！",
+    "img": "",
+    "link": "https://www.jetsotoday.com/ebisoba-ichigen-student-202611/",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "全港通用",
+    "brand": "yuu App",
+    "source": "JetsoToday 今日著數",
+    "title": "yuu玩樂專區登場",
+    "desc": "下載指定遊戲賺yuu分，兌換美食及超市獎賞！",
+    "img": "",
+    "link": "https://www.jetsotoday.com/yuu-game-202611/",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "food",
+    "dist": "全港通用",
+    "brand": "大家樂",
+    "source": "JetsoToday 今日著數",
+    "title": "大家樂Club 100會員四市抵食攻略",
+    "desc": "Club 100會員專享四市限定套餐，早市暖胃粥、午市咖哩、茶市燒味配冰、晚市家常小菜，$36起！",
+    "img": "",
+    "link": "https://www.jetsotoday.com/cafe-de-coral-club-100-20261227/",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
     "cat": "activity",
     "dist": "全港通用",
     "brand": "賽馬會平行心間",
