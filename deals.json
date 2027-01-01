@@ -1,42 +1,312 @@
 [
   {
-    "cat": "game",
-    "dist": "全港通用",
-    "brand": "Project Moon",
-    "source": "Steam 官方特賣情報",
-    "title": "2027年 新年記念報酬配布のご案内",
-    "desc": "お世話になっております、Project Moonです。この一年間、リンバスカンパニーと共にしてくださった全ての管理人様に心より感謝申し上げます。2027年の新年を迎え、管理人の皆様へ感謝の気持ちを込めて新年記念報酬を配布いたします。[2027年 新年記念報酬]...",
-    "link": "https://store.steampowered.com/news/app/1973530/view/370021728263343828",
-    "expire": "2027-01-31"
-  },
-  {
     "cat": "activity",
     "dist": "全港通用",
-    "brand": "まどドラ",
-    "source": "Steam 官方特賣情報",
-    "title": "まどドラ 新春祭 2027",
-    "desc": "˗ˏˋ🎍新年のご挨拶🎍ˊˎ˗あけましておめでとうございます。昨年は #まどドラ をたくさん遊んでいただき、誠にありがとうございました。2027年も皆さまに楽しんでいただけるよう、運営一同力を努めてまいります。本年もどうぞよろしくお願いいたします！🌸┈┈┈ 暁美...",
-    "link": "https://store.steampowered.com/news/app/2987800/view/762960796751760955",
+    "brand": "黑子娛樂",
+    "source": "巴哈姆特電玩情報",
+    "title": "《活俠傳》武俠音樂會公開〈青山舊歌謠〉完整現場演出影片 新年禮物送給玩家",
+    "desc": "《活俠傳》武俠音樂會公開〈青山舊歌謠〉完整現場演出影片，送給所有玩家的年末禮物！",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317726",
     "expire": "2027-01-31"
   },
   {
     "cat": "game",
-    "dist": "全港通用",
-    "brand": "香港情報",
-    "source": "Steam 官方特賣情報",
-    "title": "1/1(金)アップデート：1/1(金)は「モニカ」誕生日！マーメイドコーデ新登場！",
-    "desc": "1/1(金)は「モニカ」誕生日！モニカ専用「マーメイドコーデ」が登場する「モニカ誕生日ガチャ」開催中！詳細は公式サイトをご確認ください。",
-    "link": "https://store.steampowered.com/news/app/1361350/view/762960796751760769",
+    "dist": "線上",
+    "brand": "Rockstar Games",
+    "source": "巴哈姆特電玩情報",
+    "title": "《俠盜獵車手 6》美國演員指控未經授權使用其肖像 訴訟文件曝光",
+    "desc": "《俠盜獵車手 6》美國演員指控未經授權使用其肖像，訴訟文件曝光引關注！",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317727",
     "expire": "2027-01-31"
   },
   {
     "cat": "game",
+    "dist": "線上",
+    "brand": "LCK",
+    "source": "巴哈姆特電玩情報",
+    "title": "《英雄聯盟》DK戰隊欠薪爭議 LCK主導出售參賽席次優先清償薪資",
+    "desc": "《英雄聯盟》DK戰隊欠薪爭議，LCK主導出售參賽席次所得款項優先清償選手與教練薪資！",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317728",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "線上",
+    "brand": "庫洛遊戲",
+    "source": "巴哈姆特電玩情報",
+    "title": "《鳴潮》4.1版本實機展示影片公開 共鳴者「哀莫西什」亮相",
+    "desc": "開放世界動作RPG《鳴潮》公開4.1版本全新實機展示影片，共鳴者「哀莫西什」現身引期待！",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317731",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "線上",
+    "brand": "G8Bird",
+    "source": "巴哈姆特電玩情報",
+    "title": "《噗噗鳥》動作冒險遊戲2027年推出 控制小鳥解謎闖關",
+    "desc": "動作冒險遊戲《噗噗鳥》預計2027年在Steam平台推出，操控小鳥發射便便解謎闖關！",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317732",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "線上",
+    "brand": "Esoteric Games",
+    "source": "巴哈姆特電玩情報",
+    "title": "《組手：轟飛》明年4月1日登Steam 拳拳到肉武術動作遊戲",
+    "desc": "獨立遊戲《組手：轟飛》將於明年4月1日在Steam平台上市，體驗拳拳到肉的武術動作遊戲魅力！",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317733",
+    "expire": "2027-04-01"
+  },
+  {
+    "cat": "game",
+    "dist": "線上",
+    "brand": "CTW",
+    "source": "巴哈姆特電玩情報",
+    "title": "《平凡職業造就世界最強 反叛之魂》與動畫合作推出聯動活動",
+    "desc": "RPG《平凡職業造就世界最強 反叛之魂》與動畫《為美好的世界獻上祝福！》推出合作內容，聯動活動即將開幕！",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317734",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "線上",
+    "brand": "HoYoverse",
+    "source": "巴哈姆特電玩情報",
+    "title": "《絕區零》3.5版本上線 羅斯凱利法慶典同場加映",
+    "desc": "都市幻想ARPG《絕區零》3.5版本「在我們的時代裡」正式上線，羅斯凱利法紀念日與拓金日兩大慶典同場加映！",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317735",
+    "expire": "2027-01-13"
+  },
+  {
+    "cat": "game",
+    "dist": "線上",
+    "brand": "LiLiTH",
+    "source": "巴哈姆特電玩情報",
+    "title": "《Action 對魔忍》1月更新登場 麗娜性能升級",
+    "desc": "LiLiTH旗下3D角色扮演動作遊戲《Action 對魔忍》推出麗娜性能改善等更新，迎接新年新挑戰！",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317736",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
     "dist": "全港通用",
-    "brand": "香港情報",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "台灣角川公開年度暢銷榜《我在意的對象並不是男人》等作上榜",
+    "desc": "台灣角川今日（31）公開「2026 年度暢銷書籍排行榜」，完整公開銷售總榜、潛力新作、輕小說、漫畫、BL、GL、原創 IP、授權 IP、一般書及小角落童書等十大分類榜單。 &nbsp; &nbsp; 在「2026年度暢銷總榜」中，＝漫畫《我在意的對象並不是男人",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317747",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "YOASOBI 台北大巨蛋即將開唱「SUPER PLANET」星際樂園應援計劃展開",
+    "desc": "日本雙人音樂組合 YOASOBI 即將於 2027 年 1 月 9 日、10 日，帶著全新巡演「國泰世華 YOASOBI 11-city ASIA-OCEANIA Tour 2026-2027 &ldquo;超惑星 / SUPER PLANET&rdquo; ",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317748",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "剛奪下世界冠軍就解散！T1 突然宣布結束《鬥陣特攻》戰隊　令粉絲感到錯愕",
+    "desc": "12 月初才在《鬥陣特攻》最高殿堂電競賽事冠軍系列賽（OWCS）奪下世界冠軍的 T1 戰隊，今日突然發表官方公告、解散旗下《鬥陣特攻》戰隊，並感謝為戰隊奉獻的選手、教練團與支持他們的粉絲，引發眾多玩家錯愕。 &nbsp; T1 公告指出，他們與《鬥陣特攻》戰隊",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317749",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "【TiCA27】尖端出版社公開 2027 台北國際動漫節首賣情報",
+    "desc": "「2027 台北國際動漫節」將於 2027 年 1 月 28 日至 2 月 1 日，在台北世貿一館登場。尖端出版以品牌主標「閱讀尖端 樂趣無限」迎接新一年，邀請《指尖相觸 戀戀不捨》作者森下 suu 來台，並由台灣金獎漫畫家柯宥希（顆粒）帶著作品與讀者見面。兩",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317750",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《少女前線 2︰追放》主題活動「金翅雀與橄欖枝」開啟 精英人形「希麗雅」登上艾莫號",
+    "desc": "由沛羽數位娛樂代理的後啟示錄小隊戰略 RPG《少女前線 2︰追放》，今（31）日開啟主題活動「金翅雀與橄欖枝」，精英人形「希麗雅」和精英武器「斯諾特拉」同步登場。 &nbsp; 全新主題活動「金翅雀與橄欖枝」 &nbsp; 「金翅雀與橄欖枝」主題活動開啟 活動",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317752",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《三國群英傳：策定九州》全新逐鹿賽季「虎步中原」地圖釋出 袁紹、馬雲祿即將登場",
+    "desc": "由宇峻奧汀發行的跨平台三國策略遊戲《三國群英傳：策定九州》，今（31）日公開全新逐鹿賽季「虎步中原」沙盤地圖，劃分六州初始勢力搶進司隸「京畿」，並同步釋出傳說武將「袁紹」與「馬雲祿」情報解析。 &nbsp; 此外，《幻想三國誌 II》聯動第二波慶典活動亦同步開",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317753",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《總統萬歲 7 豪華版》PS5 中文實體盒裝版收錄內容揭曉",
+    "desc": "H2 Interactive 宣布，由 Kalypso Media 出品的國家建設模擬遊戲《總統萬歲 7 豪華版（Tropico 7 Deluxe Edition）》PS5 中文實體盒裝版將於 2027 年 1 月 28 日正式發售，支援語言為繁體中文、簡體中",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317754",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《緋染天空》舉辦迎春 2027 特別活動 新 SS &amp;lt;靈魂共振&amp;gt; 桐生美也/小笠原緋雨登場",
+    "desc": "Wright Flyer Studios &times; Key 聯手呈現的戲劇性 RPG《緋染天空 Heaven Burns Red》將於 2026 年 12 月 31 日 (四) 23:00 起，舉辦「緋染天空迎春 2027 特別活動」，於活動期間內登入的",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317755",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "非對稱 PvP 派對新作《啄食鏈 Pecking Order》明年問世　展開鳥蟲大亂鬥、沒撐到救援就淪為食物鏈底層",
+    "desc": "由南非獨立遊戲工作室 Talent Digital 開發、最多支援 16 名玩家的派對遊戲新作《啄食鏈》（Pecking Order）預定將於 2027 年問世；遊戲以鳥兒 vs. 蟲子為主題，玩家可以選擇加入蟲子隊為生存而戰，或是成為鳥兒隊主宰天空。 &nb",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317756",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《料理媽媽：新潮烹調》推出 Ver.1.47.0 更新 新年活動與期間限定食材「糯米」登場",
+    "desc": "Apple Arcade 上的《料理媽媽：新潮烹調》於今日推出 Ver.1.47.0 更新，並同步舉辦「新年活動」，期間限定食材「糯米」亦於新年活動登場。 &nbsp; &nbsp; 【以下內容為廠商提供資料原文】 &nbsp; 「新年活動」於 Version",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317757",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《逆水寒》3.1.2 版本元旦開打 預告「守夜人」將於新春集結",
+    "desc": "恩奕遊戲代理的開放世界 MMO《逆水寒》宣布，3.1.2 版本將於明（1）日正式上線。官方表示，作為新賽年首個大版本，本次更新將英歌舞、南音、紅樓與宋制服飾等東方元素融入外觀、劇情與副本，邀玩家在元旦當天換上新裝、重返江湖。無更市主線正篇、團本榮譽挑戰與全新輔",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317758",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "「樂高 超級瑪利歐」全新系列 2027 年登場 瑪利歐首度化身經典樂高人偶",
+    "desc": "任天堂與樂高集團合作推出的「樂高 超級瑪利歐（LEGO Super Mario）」系列將於 2027 年 1 月 1 日迎來全新一波共 8 款商品。與過往以電子互動式玩偶為核心的商品不同，這次瑪利歐、路易吉、碧姬公主等玩家熟悉的角色將首度以經典樂高迷你人偶（M",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317759",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《我的異能學院：對決》60 小時 CCB 快閃封測將於 1/1 開跑",
+    "desc": "台灣獨立遊戲開發團隊 Stitches Games 宣布，旗下首款原創策略連線對戰手機遊戲《我的異能學院：對決》（ESPER ACADEMY: RIVALS），將於 2027 年 1 月 1 日中午 12 點正式啟動為期 60 小時的 CCB 快閃封閉測試。玩",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317760",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "巴哈姆特 GNN 2026 年度十大遊樂器遊戲新聞回顧",
+    "desc": "準備迎接 2027 啦！又到了要為一年做總結的年末之際，回顧即將告別的 2026 年，還記得有哪些令你印象深刻的新聞嗎？巴哈姆特 GNN 編輯部照慣例回顧 2026 年所有新聞報導，從中根據點閱數、話題性、影響力等指標，挑選出 PC / TV / 手機 / 動",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317761",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "巴哈姆特 GNN 2026 年度十大手機遊戲新聞回顧",
+    "desc": "準備迎接 2027 啦！又到了要為一年總結的年末之際，在即將跨過的 2026 年中，還記得有哪些令你印象深刻的新聞嗎？巴哈姆特 GNN 編輯部今年也特別回頭檢視 2026 年所有的新聞報導，從中根據點閱數、話題性、影響力等指標，挑選出 PC / TV / 手機",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317762",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "巴哈姆特 GNN 2026 年度十大 PC 遊戲新聞回顧",
+    "desc": "2027 年即將到來，在 2026 這個年末之際，巴哈姆特 GNN 編輯部將先帶領玩家總結一下 2026 年期間，那些令大家關注，並且引起討論的新聞！本次特別回頭檢視 2026 年所有的新聞報導，從中根據點閱數、話題性、影響力等指標，挑選出 PC / TV /",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317763",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "巴哈姆特 GNN 2026 年度十大動漫新聞回顧",
+    "desc": "轉眼間已經是 2026 年的尾聲，又到了要為一年總結的時刻。在即將畫下句點的 2026 年中，還記得有那些令你印象深刻的新聞嗎？巴哈姆特 GNN 編輯部今年也特別回頭檢視整年度所有的新聞報導，從中根據點閱數、話題性、影響力等指標，挑選出 PC / TV / 手",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317764",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《三國：謀定天下》攜手「錢都日式涮涮鍋」推出限定聯名鍋物 元旦限定福利活動於遊戲內登場",
+    "desc": "《三國：謀定天下》將於 2027 年 1 月 1 日（五）至 1 月 31 日（日）與知名火鍋品牌「錢都日式涮涮鍋」（以下簡稱錢都）展開為期一個月的聯動合作，在全台錢都門市同步推出聯名鍋物「主公大口食肉鍋」。 &nbsp; 遊戲內同步上線「緣啟新歲」元旦限定福",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317766",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《FF XIV》繁中版玩家角色取名「偷摸她雞得死」遭停權怒告廠商求償 48 萬　判決結果出爐",
+    "desc": "一名購買《FINAL FANTASY XIV 繁體中文版》的玩家，因將角色取名為「偷摸她雞得死」，被宇峻奧汀認定名稱有性暗示並要求他更名，這名玩家拒絕後遭停權 3 天且在官網公告，氣得一狀告上法院，求償 48 萬元，並要求移除官網處分公告。新北地方法院 29 ",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317768",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "《落櫻散華抄 Re: Member》公開七位女主角戀愛玩法與全新「BOSS 積分挑戰」",
+    "desc": "神嵐遊戲今（31）日公開《落櫻散華抄 Re: Member》戀愛養成與卡牌戰鬥玩法「BOSS 積分挑戰」，每週更換對手，共設十種難度。 &nbsp; 【以下內容為廠商提供資料原文】 &nbsp; 「新年快樂！」四個字早就打好了，游標卻還停在訊息的最後一行。趁著",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317770",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
+    "source": "巴哈姆特電玩情報",
+    "title": "手繪互動繪本《阿卡西》登陸 Steam 平台 把故事裡的字拖出來就會變成真的",
+    "desc": "獨立工作室 Yayapipi Studio 自製的手繪互動繪本《阿卡西（Akashic）》於今（31）日登上 Steam 平台，把故事裡的藍色字拖出來，就變成真的動物和道具。 &nbsp; &nbsp; 《阿卡西》是一款由 AI 驅動的互動式繪本遊戲，融合了 ",
+    "link": "https://gnn.gamer.com.tw/detail.php?sn=317771",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "精選商戶",
     "source": "Steam 官方特賣情報",
-    "title": "1/1(金)アップデート：謹賀新年！お正月キャンペーン開始！",
-    "desc": "「DEAD OR ALIVE Xtreme Venus Vacation」をご利用頂き、誠にありがとうございます。アップデート内容の詳細は、 「公式サイト」 をご確認ください。今後とも「DEAD OR ALIVE Xtreme Venus Vacation」を...",
-    "link": "https://store.steampowered.com/news/app/1361350/view/762960796751760787",
+    "title": "PlayStation Gamers Can Play A 1,000-Hour Sci-Fi RPG For Free, No PS Plus Needed",
+    "desc": "While a PlayStation Plus membership comes with some great perks, there are a ton of free titles available for PlayStation gamers t",
+    "link": "https://store.steampowered.com/news/group/38666666/view/759584472516526095",
     "expire": "2027-01-31"
   },
   {
@@ -54,39 +324,9 @@
     "dist": "全港通用",
     "brand": "香港情報",
     "source": "Steam 官方特賣情報",
-    "title": "MANGA-STYLEカード登場！",
-    "desc": "新年を祝して、特別なイラストのカードが多数登場！いつもと異なるモノクロカラーのMANGA-STYLEカードに注目だ！",
-    "link": "https://store.steampowered.com/news/app/1449850/view/756205396310361806",
-    "expire": "2027-01-31"
-  },
-  {
-    "cat": "game",
-    "dist": "全港通用",
-    "brand": "香港情報",
-    "source": "Steam 官方特賣情報",
     "title": "ARK 2026 Content Year-In-Review",
     "desc": "From the scorching sands of Pyranthos to the uncharted skies of Dragontopia, 2026 took Survivors to some extraordinary new frontie...",
     "link": "https://store.steampowered.com/news/app/2399830/view/398169224348962355",
-    "expire": "2027-01-31"
-  },
-  {
-    "cat": "activity",
-    "dist": "全港通用",
-    "brand": "香港情報",
-    "source": "Steam 官方特賣情報",
-    "title": "新年明けましておめでとうございます!",
-    "desc": "㊗新年明けまして🐑おめでとうございます㊗昨年もスト6を多くの方に楽しんでいただけ、大変嬉しく思っております🙏今年は1月26日にティファ、春頃にボシュも参戦！40周年を迎えるストリートファイターシリーズ、2027年もよろしくお願いいたします‼️",
-    "link": "https://store.steampowered.com/news/app/1364780/view/394791526213879095",
-    "expire": "2027-01-31"
-  },
-  {
-    "cat": "game",
-    "dist": "全港通用",
-    "brand": "香港情報",
-    "source": "Steam 官方特賣情報",
-    "title": "「殲滅状態（アサルトモード）」 メリオダスの調整予定事項に関する事前のご案内",
-    "desc": "星の守護者さま、こんにちは。「思いがけない出会い」3.0バージョンアップデート以降、星の守護者さまからお寄せいただいたご意見をもとに、キャラ「殲滅状態（アサルトモード）」メリオダスの戦闘での活用性を改善するための調整を準備しており、事前にご案内いたします。詳細...",
-    "link": "https://store.steampowered.com/news/app/3679080/view/726931999235772030",
     "expire": "2027-01-31"
   },
   {
@@ -367,16 +607,6 @@
     "title": "SOGO 崇光百貨浪漫飄雪迎聖誕｜免費換領每週限定迪士尼貼紙",
     "desc": "【免費】SOGO 崇光百貨浪漫飄雪迎聖誕🎄｜相約崇光共度夢幻佳節✨換領每週限定迪士尼貼紙🎁！聖誕啦🔔✨！無論你想同摯愛感受濃厚節日氣氛、打卡影靚相，定係為身邊人挑選心水聖誕禮物，崇光銅鑼灣店及啟德店都已經準備好陪你迎接一個充滿驚喜嘅浪漫聖誕💖！想喺香港都親眼見...",
     "link": "https://www.jetsotoday.com/sogo-xmas-magical-20270103/",
-    "expire": "2027-01-31"
-  },
-  {
-    "cat": "deal",
-    "dist": "全港通用",
-    "brand": "聖誕回收賞｜回收零食",
-    "source": "JetsoToday 今日著數",
-    "title": "聖誕回收賞｜回收零食袋免費換領限定薯蛋頭先生食物盒！即睇換領步驟",
-    "desc": "【免費】環保迷必睇！沙田中心・沙田廣場及KOLOUR 千色匯聯乘 The Loops Hong Kong 推出「『薯』盡其用回收站」，即日起至 2027 年 1 月 3 日，H COINS 會員帶洗淨晾乾嘅塑膠或鋁箔零食包裝到商場禮賓部回收並追蹤社交平台，即免...",
-    "link": "https://www.jetsotoday.com/h-coins-the-loops-20270103/",
     "expire": "2027-01-31"
   },
   {
@@ -740,16 +970,6 @@
     "expire": "2027-01-15"
   },
   {
-    "cat": "food",
-    "dist": "全港通用",
-    "brand": "日本平價居酒屋鳥貴族",
-    "source": "JetsoToday 今日著數",
-    "title": "日本平價居酒屋鳥貴族冬季期間限定｜牛胸腹壽喜燒、韓式泡菜豚肉鍋均一價 $29.9",
-    "desc": "【飲食】鳥貴族冬季期間限定❄️味の饗宴❄️即日全線新登場📢！牛胸腹壽喜燒、韓式泡菜豚肉鍋均一價 $29.9！呢個日韓滋味組合，絕對為今次鳥貴族冬季❄️味の饗宴❄️打響頭炮！絕對要嚟試吓啊🤤！圖片只供參...",
-    "link": "https://www.jetsotoday.com/torikizoku-202612/",
-    "expire": "2027-01-15"
-  },
-  {
     "cat": "deal",
     "dist": "全港通用",
     "brand": "POP MART",
@@ -827,16 +1047,6 @@
     "title": "【張國榮紀念展延長至2027年1月】HKDI免費入場！附時間、交通及地址",
     "desc": "【免費】哥哥迷必去免費展覽！「風華70 • 設計共鳴 哥哥紀念展」因反應熱烈，正式延長展期至 2027 年 1 月 4 日！於將軍澳香港知專設計學院 HKDI A002-3 免費入場，每日上午 10 ...",
     "link": "https://www.jetsotoday.com/leslie-grace-70-exhibition-20270401/",
-    "expire": "2027-01-15"
-  },
-  {
-    "cat": "deal",
-    "dist": "全港通用",
-    "brand": "松本清",
-    "source": "JetsoToday 今日著數",
-    "title": "松本清幸運輪抽獎活動、特選會員專屬驚喜（至2月9日）",
-    "desc": "【購物】松本清幸運輪抽獎活動・新一輪正式登場！感謝大家嘅熱烈支持！松本清新一輪幸運輪抽獎於 2027年1月1日至2月9日 正式舉行！想試下自己手氣、隨時抽中購物優惠券嘅朋友，記得把握機會出擊啦！同期加...",
-    "link": "https://www.jetsotoday.com/matsukiyo-gwp-20270209/",
     "expire": "2027-01-15"
   },
   {
