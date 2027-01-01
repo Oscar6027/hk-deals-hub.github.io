@@ -1,0 +1,15 @@
+{
+  "name": "生活著數・情報聚合站",
+  "short_name": "生活情報",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#081229",
+  "theme_color": "#081229",
+  "icons": [
+    {
+      "src": "image_d26909fc (6).jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
