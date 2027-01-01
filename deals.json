@@ -1,6 +1,46 @@
 [
   {
     "cat": "activity",
+    "dist": "新界",
+    "brand": "沙田中心",
+    "source": "JetsoToday 今日著數",
+    "title": "沙田中心聖誕回收賞，回收零食袋換領限定食物盒",
+    "desc": "沙田中心聯乘推出回收活動，回收零食袋換領限定薯蛋頭先生食物盒，詳情請見換領步驟。",
+    "link": "https://www.jetsotoday.com/h-coins-the-loops-20270103/",
+    "expire": "2027-01-03"
+  },
+  {
+    "cat": "food",
+    "dist": "全港通用",
+    "brand": "鳥貴族",
+    "source": "JetsoToday 今日著數",
+    "title": "鳥貴族冬季限定，日韓美食均一價$29.9",
+    "desc": "鳥貴族冬季期間限定，牛胸腹壽喜燒、韓式泡菜豚肉鍋均一價$29.9，味蕾盛宴等您來品嚐。",
+    "link": "https://www.jetsotoday.com/torikizoku-202612/",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "松本清",
+    "source": "JetsoToday 今日著數",
+    "title": "松本清幸運輪抽獎，特選會員專屬驚喜（至2月9日）",
+    "desc": "松本清幸運輪抽獎活動於1月1日至2月9日進行，特選會員專屬驚喜等您來拿。",
+    "link": "https://www.jetsotoday.com/matsukiyo-gwp-20270209/",
+    "expire": "2027-02-09"
+  },
+  {
+    "cat": "food",
+    "dist": "全港通用",
+    "brand": "Carr's",
+    "source": "JetsoToday 今日著數",
+    "title": "食安警示：英國Carr's餅乾糖含量超标，涉事批次即停售",
+    "desc": "食安中心發出警示，英國品牌Carr's餅乾糖含量不符標籤規定，涉事批次即停售。詳情請見產品資訊。",
+    "link": "https://www.jetsotoday.com/carrs-cracker-202611/",
+    "expire": "2027-04-03"
+  },
+  {
+    "cat": "activity",
     "dist": "全港通用",
     "brand": "黑子娛樂",
     "source": "巴哈姆特電玩情報",
