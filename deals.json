@@ -1,5 +1,105 @@
 [
   {
+    "cat": "game",
+    "dist": "全港通用",
+    "brand": "Project Moon",
+    "source": "Steam 官方特賣情報",
+    "title": "2027年 新年記念報酬配布のご案内",
+    "desc": "お世話になっております、Project Moonです。この一年間、リンバスカンパニーと共にしてくださった全ての管理人様に心より感謝申し上げます。2027年の新年を迎え、管理人の皆様へ感謝の気持ちを込めて新年記念報酬を配布いたします。[2027年 新年記念報酬]...",
+    "link": "https://store.steampowered.com/news/app/1973530/view/370021728263343828",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "activity",
+    "dist": "全港通用",
+    "brand": "まどドラ",
+    "source": "Steam 官方特賣情報",
+    "title": "まどドラ 新春祭 2027",
+    "desc": "˗ˏˋ🎍新年のご挨拶🎍ˊˎ˗あけましておめでとうございます。昨年は #まどドラ をたくさん遊んでいただき、誠にありがとうございました。2027年も皆さまに楽しんでいただけるよう、運営一同力を努めてまいります。本年もどうぞよろしくお願いいたします！🌸┈┈┈ 暁美...",
+    "link": "https://store.steampowered.com/news/app/2987800/view/762960796751760955",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "全港通用",
+    "brand": "香港情報",
+    "source": "Steam 官方特賣情報",
+    "title": "1/1(金)アップデート：1/1(金)は「モニカ」誕生日！マーメイドコーデ新登場！",
+    "desc": "1/1(金)は「モニカ」誕生日！モニカ専用「マーメイドコーデ」が登場する「モニカ誕生日ガチャ」開催中！詳細は公式サイトをご確認ください。",
+    "link": "https://store.steampowered.com/news/app/1361350/view/762960796751760769",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "全港通用",
+    "brand": "香港情報",
+    "source": "Steam 官方特賣情報",
+    "title": "1/1(金)アップデート：謹賀新年！お正月キャンペーン開始！",
+    "desc": "「DEAD OR ALIVE Xtreme Venus Vacation」をご利用頂き、誠にありがとうございます。アップデート内容の詳細は、 「公式サイト」 をご確認ください。今後とも「DEAD OR ALIVE Xtreme Venus Vacation」を...",
+    "link": "https://store.steampowered.com/news/app/1361350/view/762960796751760787",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "香港情報",
+    "source": "Steam 官方特賣情報",
+    "title": "Kick-off the New Year with the Subaru Outback Wilderness!",
+    "desc": "Step into the wild with Subaru's off-road wagon, the 2024 Subaru Outback Wilderness. This edition of the Outback comes with everyt...",
+    "link": "https://store.steampowered.com/news/app/2483190/view/364392227660628535",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "全港通用",
+    "brand": "香港情報",
+    "source": "Steam 官方特賣情報",
+    "title": "MANGA-STYLEカード登場！",
+    "desc": "新年を祝して、特別なイラストのカードが多数登場！いつもと異なるモノクロカラーのMANGA-STYLEカードに注目だ！",
+    "link": "https://store.steampowered.com/news/app/1449850/view/756205396310361806",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "全港通用",
+    "brand": "香港情報",
+    "source": "Steam 官方特賣情報",
+    "title": "ARK 2026 Content Year-In-Review",
+    "desc": "From the scorching sands of Pyranthos to the uncharted skies of Dragontopia, 2026 took Survivors to some extraordinary new frontie...",
+    "link": "https://store.steampowered.com/news/app/2399830/view/398169224348962355",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "activity",
+    "dist": "全港通用",
+    "brand": "香港情報",
+    "source": "Steam 官方特賣情報",
+    "title": "新年明けましておめでとうございます!",
+    "desc": "㊗新年明けまして🐑おめでとうございます㊗昨年もスト6を多くの方に楽しんでいただけ、大変嬉しく思っております🙏今年は1月26日にティファ、春頃にボシュも参戦！40周年を迎えるストリートファイターシリーズ、2027年もよろしくお願いいたします‼️",
+    "link": "https://store.steampowered.com/news/app/1364780/view/394791526213879095",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "game",
+    "dist": "全港通用",
+    "brand": "香港情報",
+    "source": "Steam 官方特賣情報",
+    "title": "「殲滅状態（アサルトモード）」 メリオダスの調整予定事項に関する事前のご案内",
+    "desc": "星の守護者さま、こんにちは。「思いがけない出会い」3.0バージョンアップデート以降、星の守護者さまからお寄せいただいたご意見をもとに、キャラ「殲滅状態（アサルトモード）」メリオダスの戦闘での活用性を改善するための調整を準備しており、事前にご案内いたします。詳細...",
+    "link": "https://store.steampowered.com/news/app/3679080/view/726931999235772030",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "activity",
+    "dist": "全港通用",
+    "brand": "大館",
+    "source": "JetsoToday 今日著數",
+    "title": "大館 FAN 特別禮遇｜參與活動免費獲贈節日限定禮「襪」",
+    "desc": "【玩樂】大館 FAN 特別禮遇：聖誕藝遊禮遇！今個聖誕，又多一個必訪大館的精彩理由！大館FAN尊享「聖誕藝遊禮遇」，參與活動即可獲贈節日限定禮「襪」一對！襪身融合俏皮聖誕圖案與彩繪玻璃風格的繽紛拱門設計，奪目又充滿節日玩味！ ​ 只需輕鬆完成以下三項活動，即可...",
+    "link": "https://www.jetsotoday.com/tai-kwun-festive-20270103/",
+    "expire": "2027-01-31"
+  },
+  {
     "cat": "food",
     "dist": "九龍",
     "brand": "香格里拉酒店 Café Kool",
