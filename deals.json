@@ -1,5 +1,17 @@
 [
   {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "KKday",
+    "source": "KKday 玩樂優惠",
+    "title": "KKday│旅遊行程．當地體驗．在地生活 - KKday",
+    "desc": "KKday│旅遊行程．當地體驗．在地生活 KKday",
+    "img": "",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1zTllzNzVKTjdHUnNWdUl2SkROYTBMQUJFVklFTEt5ODFkS1Q1U1Vhbk1XLWJoS3RtZnhfUkcwNHk?oc=5",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
     "cat": "food",
     "dist": "全港通用",
     "brand": "一幻拉麵",
