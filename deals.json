@@ -1,5 +1,29 @@
 [
   {
+    "cat": "activity",
+    "dist": "全港通用",
+    "brand": "賽馬會平行心間",
+    "source": "JetsoToday 今日著數",
+    "title": "賽馬會平行心間免費換禮品",
+    "desc": "12-24歲入會免費獲盲盒相機鎖匙扣",
+    "img": "",
+    "link": "https://www.jetsotoday.com/jc-levelmind-20270131/",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
+    "brand": "JetsoToday",
+    "source": "JetsoToday 今日著數",
+    "title": "csl防騙貼士｜AI透過手指動作都能破解手機密碼？3大必學手機保安自保法",
+    "desc": "【資訊】#csl反詐專員提提你 🚨｜密碼冇外洩？AI都可能識破你嘅手機密碼！精明防騙自保貼士！csl 反詐專員提醒，即使無拍到手機畫面，AI 亦可能透過影片分析輸入密碼時嘅手指動作推斷手機解鎖密碼！平時搭車、食飯或等𨋢都要小心，即睇善用生物",
+    "img": "",
+    "link": "https://www.jetsotoday.com/csl-ai-tips-2026/",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
     "cat": "food",
     "dist": "全港通用",
     "brand": "Pizza Hut",
