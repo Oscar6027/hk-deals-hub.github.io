@@ -1,0 +1,10 @@
+（Enter file contents here）
+[
+  {
+    "cat": "food",
+    "dist": "全港通用",
+    "title": "系統初始化完成",
+    "desc": "每日早上 8 點將自動更新最新香港美食、活動、生活與電玩優惠。",
+    "expire": "2028-12-31"
+  }
+]
