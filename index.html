@@ -131,74 +131,193 @@
   <span id="hintText">點擊標題或按鈕直達原網頁</span>
 </div>
 <div class="container mode-a" id="list"><div class="empty">正在載入最新情報...</div></div>
+<script>
+const i18n = {
+  "zh-HK": {
+    title: "生活著數・情報聚合", search: "搜尋商戶、活動、美食或關鍵字...", refresh: "🔄 一鍵更新",
+    cats: { all: "全部情報", fav: "❤️ 我的最愛", activity: "精選活動", food: "美食超市", deal: "生活購物", game: "電玩遊戲" },
+    dists: { all: "全部地區", "全港通用": "全港通用", "九龍": "九龍區", "港島": "港島區", "新界": "新界區", "線上": "線上平台" },
+    hintA: "點擊標題或按鈕直達原網頁", hintB: "手指向上輕推切換下一條", count: n => `共 ${n} 條有效情報`,
+    source: "來源：", expire: "有效至：", copy: "複製", copied: "已複製連結！", go: "查看原文 →",
+    empty: "暫無符合條件的情報", emptyFav: "還沒有收藏任何優惠，點擊卡片上的 ❤️ 即可加入",
+    favBtn: "收藏", shareBtn: "分享", openBtn: "詳情", todayTag: "🆕 今日最新", lastDays: d => `🔥 剩 ${d} 天`
+  },
+  "zh-CN": {
+    title: "生活优惠・情报聚合", search: "搜索商户、活动、美食或关键字...", refresh: "🔄 一键更新",
+    cats: { all: "全部情报", fav: "❤️ 我的最爱", activity: "精选活动", food: "美食超市", deal: "生活购物", game: "电玩游戏" },
+    dists: { all: "全部地区", "全港通用": "全港通用", "九龍": "九龙区", "港島": "港岛区", "新界": "新界区", "線上": "线上平台" },
+    hintA: "点击标题或按钮直达原网页", hintB: "手指向上轻推切换下一条", count: n => `共 ${n} 条有效情报`,
+    source: "来源：", expire: "有效至：", copy: "复制", copied: "已复制链接！", go: "查看原文 →",
+    empty: "暂无符合条件的情报", emptyFav: "还没有收藏任何优惠，点击卡片上的 ❤️ 即可加入",
+    favBtn: "收藏", shareBtn: "分享", openBtn: "详情", todayTag: "🆕 今日最新", lastDays: d => `🔥 剩 ${d} 天`
+  },
+  "en": {
+    title: "Deals & Events Hub", search: "Search brands, events, food...", refresh: "🔄 Refresh",
+    cats: { all: "All", fav: "❤️ Favorites", activity: "Events", food: "Food", deal: "Shopping", game: "Gaming" },
+    dists: { all: "All Areas", "全港通用": "Territory-wide", "九龍": "Kowloon", "港島": "HK Island", "新界": "New Territories", "線上": "Online" },
+    hintA: "Tap title or button to open source", hintB: "Swipe up for next deal", count: n => `${n} active deals`,
+    source: "Source: ", expire: "Valid until: ", copy: "Copy", copied: "Link copied!", go: "Open →",
+    empty: "No matching deals found", emptyFav: "No favorites yet. Tap ❤️ on any deal to save.",
+    favBtn: "Save", shareBtn: "Share", openBtn: "Open", todayTag: "🆕 New Today", lastDays: d => `🔥 ${d}d left`
+  }
+};
+
+let dealsData = [], currentCat = 'all', currentDist = 'all', keyword = '', currentLang = 'zh-HK', viewMode = 'a';
+let currentUser = localStorage.getItem('jetso_current_user') || '預設賬戶';
+
+function getUserFavs() {
+  try { return JSON.parse(localStorage.getItem('jetso_favs_' + currentUser) || '[]'); } catch { return []; }
+}
+
+function toggleFav(link, e) {
+  if (e) e.stopPropagation();
+  let favs = getUserFavs();
+  favs = favs.includes(link) ? favs.filter(x => x !== link) : [link, ...favs];
+  localStorage.setItem('jetso_favs_' + currentUser, JSON.stringify(favs));
+  render();
+}
+
+function switchAccount() {
+  const name = prompt(`目前賬戶：【${currentUser}】\n輸入新的個人賬戶名稱：`, currentUser);
+  if (name && name.trim()) {
+    currentUser = name.trim();
+    localStorage.setItem('jetso_current_user', currentUser);
+    document.getElementById('userBtn').innerText = '👤 ' + currentUser;
+    render();
+  }
+}
+
+async function forceRefresh() {
+  const btn = document.getElementById('refreshBtn');
+  btn.innerText = '⏳ 同步中...';
+  await loadDeals();
+  try {
+    const rss = encodeURIComponent('https://www.jetsoclub.' + 'com/feed/');
+    const res = await fetch('https://api.rss2json.' + 'com/v1/api.json?rss_url=' + rss);
+    const data = await res.json();
+    if (data.items) {
+      const today = new Date().toISOString().split('T')[0];
+      const existing = new Set(dealsData.map(d => d.link));
+      let added = 0;
+      for (const item of data.items.slice(0, 15)) {
+        if (item.link && !existing.has(item.link)) {
+          dealsData.unshift({
+            cat: 'deal', dist: '全港通用', brand: '即時情報', source: 'JetsoClub 即時同步',
+            title: item.title, desc: (item.description || '').replace(/<[^>]+>/g, '').trim().slice(0, 70) || '點擊查看詳情',
+            link: item.link, added: today, expire: '2027-02-28'
+          });
+          added++;
+        }
+      }
+      render();
+      btn.innerText = added > 0 ? `✅ 新增 ${added} 條` : '✅ 已是最新';
+    }
+  } catch { btn.innerText = '✅ 已刷新'; }
+  setTimeout(() => { btn.innerText = i18n[currentLang].refresh; }, 2000);
+}
+function quickFilter(w) { const b = document.getElementById('searchInput'); b.value = b.value === w ? '' : w; keyword = b.value; render(); }
+
+function randomPick() {
+  const today = new Date().toISOString().split('T')[0];
+  const pool = dealsData.filter(d => d.link && d.expire >= today);
+  if (!pool.length) return;
+  const p = pool[Math.floor(Math.random() * pool.length)];
+  if (confirm(`🎲 隨機抽中：\n【${p.brand || '精選'}】${p.title}\n\n按確定打開詳情！`)) window.open(p.link, '_blank');
+}
+
+function copyMorningBrief() {
+  const today = new Date().toISOString().split('T')[0];
+  const top = dealsData.filter(d => d.link && d.expire >= today).slice(0, 6);
+  const lines = top.map((d, i) => `${i + 1}. 【${d.brand || '優惠'}】${d.title}\n👉 ${d.link}`).join('\n\n');
+  navigator.clipboard.writeText(`📅 ${today} 最新生活著數精選：\n\n${lines}`);
+  alert('已複製今日家庭早報！');
+}
+
+function applyUILang() {
+  const t = i18n[currentLang];
+  document.getElementById('siteTitle').innerText = t.title;
+  document.getElementById('searchInput').placeholder = t.search;
+  document.getElementById('refreshBtn').innerText = t.refresh;
+  ['all','fav','activity','food','deal','game'].forEach(k => document.getElementById('tab-'+k).innerText = t.cats[k]);
+  const dMap = { 'dist-all':'all', 'dist-hk':'全港通用', 'dist-kl':'九龍', 'dist-hki':'港島', 'dist-nt':'新界', 'dist-on':'線上' };
+  Object.keys(dMap).forEach(id => document.getElementById(id).innerText = t.dists[dMap[id]]);
+  document.getElementById('hintText').innerText = viewMode === 'b' ? t.hintB : t.hintA;
+}
+
+function mkEl(tag, cls, txt) { const el = document.createElement(tag); if (cls) el.className = cls; if (txt !== undefined) el.innerText = txt; return el; }
+
+async function loadDeals() {
+  document.getElementById('userBtn').innerText = '👤 ' + currentUser;
+  try {
+    const res = await fetch('deals.json?t=' + Date.now());
+    dealsData = await res.json();
+    const today = new Date().toISOString().split('T')[0];
+    const validLinks = new Set(dealsData.filter(d => d.expire >= today && d.link).map(d => d.link));
+    localStorage.setItem('jetso_favs_' + currentUser, JSON.stringify(getUserFavs().filter(l => validLinks.has(l))));
+    render();
+  } catch {
+    const list = document.getElementById('list');
+    list.innerHTML = '';
+    list.appendChild(mkEl('div', 'empty', '載入失敗，請重新整理'));
+  }
+}
+
+function copyShare(title, link) { navigator.clipboard.writeText(`${title}\n${link}`); alert(i18n[currentLang].copied); }
+
+function render() {
+  const t = i18n[currentLang], today = new Date().toISOString().split('T')[0], todayMs = new Date(today).getTime();
+  const list = document.getElementById('list'), userFavs = getUserFavs();
+  const filtered = dealsData.filter(item => {
+    if (!item.link || item.expire < today) return false;
+    if (currentCat === 'fav' && !userFavs.includes(item.link)) return false;
+    if (currentCat !== 'all' && currentCat !== 'fav' && item.cat !== currentCat) return false;
+    if (currentDist !== 'all' && item.dist !== currentDist) return false;
+    const kw = keyword.toLowerCase();
+    return !kw || (item.title + item.desc + (item.brand || '') + (item.source || '')).toLowerCase().includes(kw);
+  });
+  document.getElementById('countText').innerText = t.count(filtered.length);
+  list.innerHTML = '';
+  if (!filtered.length) { list.appendChild(mkEl('div', 'empty', currentCat === 'fav' ? t.emptyFav : t.empty)); return; }
+  for (const item of filtered.slice(0, 60)) {
+    const brand = item.brand || '精選商戶', source = item.source || '情報站';
+    const distLabel = t.dists[item.dist] || item.dist, catLabel = t.cats[item.cat] || item.cat;
+    const isLiked = userFavs.includes(item.link), isToday = item.added === today;
+    const daysLeft = Math.ceil((new Date(item.expire).getTime() - todayMs) / 86400000);
+    if (viewMode === 'b') {
+      const card = mkEl('div', 'reel-card');
+      if (item.img) { const img = mkEl('img', 'reel-bg-img'); img.src = item.img; card.appendChild(img); }
+      card.appendChild(mkEl('div', 'reel-overlay'));
+      const content = mkEl('div', 'reel-content'), badges = mkEl('div', 'reel-badges');
+      badges.appendChild(mkEl('span', 'reel-badge', catLabel)); badges.appendChild(mkEl('span', 'reel-badge dark', brand)); badges.appendChild(mkEl('span', 'reel-badge dark', distLabel));
+      if (isToday) badges.appendChild(mkEl('span', 'reel-badge', t.todayTag));
+      if (daysLeft >= 0 && daysLeft <= 2) badges.appendChild(mkEl('span', 'reel-badge red', t.lastDays(daysLeft || 1)));
+      content.appendChild(badges); content.appendChild(mkEl('div', 'reel-title', item.title)); content.appendChild(mkEl('div', 'reel-desc', item.desc));
       content.appendChild(mkEl('div', 'reel-meta', `${t.source}${source} ｜ ${t.expire}${item.expire}`));
-      const cta = mkEl('a', 'reel-cta', t.go);
-      cta.href = item.link; cta.target = '_blank'; cta.rel = 'noopener';
-      content.appendChild(cta);
+      const cta = mkEl('a', 'reel-cta', t.go); cta.href = item.link; cta.target = '_blank'; cta.rel = 'noopener'; content.appendChild(cta);
       card.appendChild(content);
-
       const side = mkEl('div', 'reel-sidebar');
-      const favBtn = mkEl('button', 'reel-action');
-      favBtn.onclick = e => toggleFav(item.link, e);
-      favBtn.appendChild(mkEl('div', isLiked ? 'reel-circle liked' : 'reel-circle', isLiked ? '❤️' : '🤍'));
-      favBtn.appendChild(mkEl('span', '', t.favBtn));
-      side.appendChild(favBtn);
-
-      const shrBtn = mkEl('button', 'reel-action');
-      shrBtn.onclick = () => copyShare(title, item.link);
-      shrBtn.appendChild(mkEl('div', 'reel-circle', '🔗'));
-      shrBtn.appendChild(mkEl('span', '', t.shareBtn));
-      side.appendChild(shrBtn);
-
-      const opnBtn = mkEl('a', 'reel-action');
-      opnBtn.href = item.link; opnBtn.target = '_blank'; opnBtn.rel = 'noopener';
-      opnBtn.appendChild(mkEl('div', 'reel-circle', '↗️'));
-      opnBtn.appendChild(mkEl('span', '', t.openBtn));
-      side.appendChild(opnBtn);
-
-      card.appendChild(side);
-      list.appendChild(card);
+      const favBtn = mkEl('button', 'reel-action'); favBtn.onclick = e => toggleFav(item.link, e);
+      favBtn.appendChild(mkEl('div', isLiked ? 'reel-circle liked' : 'reel-circle', isLiked ? '❤️' : '🤍')); favBtn.appendChild(mkEl('span', '', t.favBtn)); side.appendChild(favBtn);
+      const shrBtn = mkEl('button', 'reel-action'); shrBtn.onclick = () => copyShare(item.title, item.link);
+      shrBtn.appendChild(mkEl('div', 'reel-circle', '🔗')); shrBtn.appendChild(mkEl('span', '', t.shareBtn)); side.appendChild(shrBtn);
+      const opnBtn = mkEl('a', 'reel-action'); opnBtn.href = item.link; opnBtn.target = '_blank'; opnBtn.rel = 'noopener';
+      opnBtn.appendChild(mkEl('div', 'reel-circle', '↗️')); opnBtn.appendChild(mkEl('span', '', t.openBtn)); side.appendChild(opnBtn);
+      card.appendChild(side); list.appendChild(card);
     } else {
-      const card = mkEl('div', 'card');
-      const tagRow = mkEl('div', 'tag-row');
-      const leftTags = mkEl('div', 'left-tags');
-      leftTags.appendChild(mkEl('span', 'cat-tag', catLabel));
-      leftTags.appendChild(mkEl('span', 'brand-tag', brand));
+      const card = mkEl('div', 'card'), tagRow = mkEl('div', 'tag-row'), leftTags = mkEl('div', 'left-tags');
+      leftTags.appendChild(mkEl('span', 'cat-tag', catLabel)); leftTags.appendChild(mkEl('span', 'brand-tag', brand));
       if (isToday) leftTags.appendChild(mkEl('span', 'new-tag', t.todayTag));
       if (daysLeft >= 0 && daysLeft <= 2) leftTags.appendChild(mkEl('span', 'urgent-tag', t.lastDays(daysLeft || 1)));
-      tagRow.appendChild(leftTags);
-      tagRow.appendChild(mkEl('span', 'dist-tag', distLabel));
-      card.appendChild(tagRow);
-
-      const aTitle = mkEl('a', 'card-title-link');
-      aTitle.href = item.link; aTitle.target = '_blank'; aTitle.rel = 'noopener';
-      aTitle.appendChild(mkEl('h3', '', `${title} ↗`));
-      card.appendChild(aTitle);
-
-      card.appendChild(mkEl('p', '', desc));
-      card.appendChild(mkEl('div', 'source-info', `${t.source}${source}`));
-
-      const fRow = mkEl('div', 'footer-row');
-      const expSpan = mkEl('span', '', `${t.expire}${item.expire}`);
-      expSpan.style.cssText = 'font-size:0.75rem;color:#94a3b8;';
-      fRow.appendChild(expSpan);
-
+      tagRow.appendChild(leftTags); tagRow.appendChild(mkEl('span', 'dist-tag', distLabel)); card.appendChild(tagRow);
+      const aTitle = mkEl('a', 'card-title-link'); aTitle.href = item.link; aTitle.target = '_blank'; aTitle.rel = 'noopener';
+      aTitle.appendChild(mkEl('h3', '', `${item.title} ↗`)); card.appendChild(aTitle);
+      card.appendChild(mkEl('p', '', item.desc)); card.appendChild(mkEl('div', 'source-info', `${t.source}${source}`));
+      const fRow = mkEl('div', 'footer-row'), expSpan = mkEl('span', '', `${t.expire}${item.expire}`); expSpan.style.cssText = 'font-size:0.75rem;color:#94a3b8;'; fRow.appendChild(expSpan);
       const actGrp = mkEl('div', 'action-group');
-      const hBtn = mkEl('button', isLiked ? 'heart-btn liked' : 'heart-btn', isLiked ? '❤️' : '🤍');
-      hBtn.onclick = e => toggleFav(item.link, e);
-      actGrp.appendChild(hBtn);
-
-      const cBtn = mkEl('button', 'copy-btn', t.copy);
-      cBtn.onclick = () => copyShare(title, item.link);
-      actGrp.appendChild(cBtn);
-
-      const gBtn = mkEl('a', 'go-btn', t.go);
-      gBtn.href = item.link; gBtn.target = '_blank'; gBtn.rel = 'noopener';
-      actGrp.appendChild(gBtn);
-
-      fRow.appendChild(actGrp);
-      card.appendChild(fRow);
-      list.appendChild(card);
+      const hBtn = mkEl('button', isLiked ? 'heart-btn liked' : 'heart-btn', isLiked ? '❤️' : '🤍'); hBtn.onclick = e => toggleFav(item.link, e); actGrp.appendChild(hBtn);
+      const cBtn = mkEl('button', 'copy-btn', t.copy); cBtn.onclick = () => copyShare(item.title, item.link); actGrp.appendChild(cBtn);
+      const gBtn = mkEl('a', 'go-btn', t.go); gBtn.href = item.link; gBtn.target = '_blank'; gBtn.rel = 'noopener'; actGrp.appendChild(gBtn);
+      fRow.appendChild(actGrp); card.appendChild(fRow); list.appendChild(card);
     }
   }
 }
@@ -206,49 +325,34 @@
 document.getElementById('modeSwitch').addEventListener('click', e => {
   if (!e.target.classList.contains('pill-btn')) return;
   document.querySelectorAll('#modeSwitch .pill-btn').forEach(b => b.classList.remove('active'));
-  e.target.classList.add('active');
-  viewMode = e.target.dataset.mode;
+  e.target.classList.add('active'); viewMode = e.target.dataset.mode;
   document.body.classList.toggle('in-mode-b', viewMode === 'b');
   document.getElementById('list').className = viewMode === 'b' ? 'container mode-b' : 'container mode-a';
-  applyUILang();
-  render();
+  applyUILang(); render();
 });
-
 document.getElementById('langSwitch').addEventListener('click', e => {
   if (!e.target.classList.contains('pill-btn')) return;
   document.querySelectorAll('#langSwitch .pill-btn').forEach(b => b.classList.remove('active'));
-  e.target.classList.add('active');
-  currentLang = e.target.dataset.lang;
-  applyUILang();
-  render();
+  e.target.classList.add('active'); currentLang = e.target.dataset.lang; applyUILang(); render();
 });
-
 document.getElementById('catTabs').addEventListener('click', e => {
   if (!e.target.classList.contains('btn')) return;
   document.querySelectorAll('#catTabs .btn').forEach(b => b.classList.remove('active'));
-  e.target.classList.add('active');
-  currentCat = e.target.dataset.cat;
-  render();
+  e.target.classList.add('active'); currentCat = e.target.dataset.cat; render();
 });
-
 document.getElementById('distTabs').addEventListener('click', e => {
   if (!e.target.classList.contains('btn')) return;
   document.querySelectorAll('#distTabs .btn').forEach(b => b.classList.remove('active'));
-  e.target.classList.add('active');
-  currentDist = e.target.dataset.dist;
-  render();
+  e.target.classList.add('active'); currentDist = e.target.dataset.dist; render();
 });
-
-document.getElementById('searchInput').addEventListener('input', e => {
-  keyword = e.target.value.trim();
-  render();
-});
+document.getElementById('searchInput').addEventListener('input', e => { keyword = e.target.value.trim(); render(); });
 
 applyUILang();
 loadDeals();
 </script>
 </body>
 </html>
+
 
 
 
