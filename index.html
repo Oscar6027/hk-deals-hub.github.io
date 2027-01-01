@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="zh-HK">
 <head>
@@ -13,7 +14,7 @@
   :root { --p: #1d4ed8; --t: #234696; --b: #081229; --bg: #f1f5f9; }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", sans-serif; }
   body { background: var(--bg); color: #1e293b; padding-bottom: 68px; }
-  header { background: linear-gradient(135deg, var(--t), var(--b)); color: #fff; padding: 10px 12px 10px; position: sticky; top: 0; z-index: 20; }
+  header { background: linear-gradient(135deg, var(--t), var(--b)); color: #fff; padding: 10px 12px; position: sticky; top: 0; z-index: 20; }
   .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
   .brand { display: flex; align-items: center; gap: 8px; }
   .logo { width: 28px; height: 28px; border-radius: 7px; object-fit: cover; }
@@ -45,7 +46,6 @@
   .hbtn.liked { background: #ffe4e6; border-color: #fda4af; }
   .gbtn { background: var(--p); color: #fff; text-decoration: none; padding: 5px 11px; border-radius: 6px; font-size: 0.8rem; font-weight: bold; }
   .cbtn { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 5px 9px; border-radius: 6px; cursor: pointer; font-size: 0.8rem; }
-  /* 修正版面 B 動態高度，完整顯示底部按鈕不被切斷 */
   body.in-b { padding-bottom: 58px; overflow: hidden; }
   .mode-b { height: calc(100dvh - 245px); overflow-y: scroll; scroll-snap-type: y mandatory; background: #050b18; }
   .rcard { height: calc(100dvh - 245px); scroll-snap-align: start; scroll-snap-stop: always; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px 68px 22px 16px; color: #fff; background: radial-gradient(circle at top right, #1e3a8a, #081229 70%); overflow: hidden; }
@@ -59,7 +59,6 @@
   .ract { display: flex; flex-direction: column; align-items: center; gap: 3px; background: none; border: none; color: #fff; cursor: pointer; font-size: 0.7rem; }
   .rcir { width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; }
   .rcir.liked { background: rgba(225,29,72,0.9); }
-  /* 底部原生 APP 導航欄與設定頁 */
   .bnav { position: fixed; bottom: 0; left: 0; right: 0; height: 58px; background: #fff; border-top: 1px solid #cbd5e1; display: flex; z-index: 30; }
   .nitem { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: none; border: none; color: #64748b; font-size: 0.72rem; font-weight: 600; cursor: pointer; }
   .nitem.active { color: var(--p); font-weight: 800; }
@@ -75,25 +74,170 @@
   .empty { text-align: center; color: #64748b; padding: 50px 20px; }
 </style>
 </head>
+<body>
+<header>
+  <div class="top-bar">
+    <div class="brand"><img class="logo" src="image_d26909fc (6).jpg"><h1 id="t-title">生活著數・情報聚合</h1></div>
+    <button class="rbtn" id="rbtn">🔄 一鍵更新</button>
+  </div>
+  <input type="text" id="q" class="sbox" placeholder="搜尋商戶、活動、美食或關鍵字...">
+</header>
+
+<div id="main-filters">
+  <div class="bar" id="cats">
+    <button class="btn active" data-c="all">全部情報</button>
+    <button class="btn" data-c="activity">精選活動</button>
+    <button class="btn" data-c="food">美食超市</button>
+    <button class="btn" data-c="deal">生活購物</button>
+    <button class="btn" data-c="game">電玩遊戲</button>
+  </div>
+  <div class="bar" id="dists">
+    <button class="btn dist active" data-d="all">全部地區</button>
+    <button class="btn dist" data-d="全港通用">全港通用</button>
+    <button class="btn dist" data-d="九龍">九龍區</button>
+    <button class="btn dist" data-d="港島">港島區</button>
+    <button class="btn dist" data-d="新界">新界區</button>
+    <button class="btn dist" data-d="線上">線上平台</button>
+  </div>
+  <div class="bar">
+    <button class="chip" id="b-brief">📋 複製家庭早報</button>
+    <button class="chip" id="b-rand">🎲 隨機抽一條</button>
+    <button class="chip" data-kw="市集">🎪 市集</button>
+    <button class="chip" data-kw="展覽">🖼️ 展覽</button>
+    <button class="chip" data-kw="KKday">🧳 KKday</button>
+    <button class="chip" data-kw="麥當勞">🍔 麥當勞</button>
+  </div>
+  <div class="stat"><span id="cnt">載入中...</span><span id="hint">點擊標題或按鈕直達原網頁</span></div>
+</div>
+
+<div class="mode-a" id="list"><div class="empty">正在載入最新情報...</div></div>
+
+<div class="set-box" id="settings-view">
+  <div class="scard">
+    <h3 id="s-user-t">👤 個人賬戶設定（永久自動記住）</h3>
+    <input type="text" id="u-input" class="uinput" placeholder="輸入你的名字（如 Oscar）">
+    <button class="sbtn active" id="u-save" style="width:100%;">儲存並切換賬戶</button>
+  </div>
+  <div class="scard">
+    <h3 id="s-mode-t">📱 瀏覽版面選擇</h3>
+    <div class="sbtns" id="msw">
+      <button class="sbtn active" data-m="a">版面 A（清單列表）</button>
+      <button class="sbtn" data-m="b">版面 B（全螢幕滑動）</button>
+    </div>
+  </div>
+  <div class="scard">
+    <h3 id="s-lang-t">🌐 介面語言選擇</h3>
+    <div class="sbtns" id="lsw">
+      <button class="sbtn active" data-l="hk">繁體中文</button>
+      <button class="sbtn" data-l="cn">简体中文</button>
+      <button class="sbtn" data-l="en">English</button>
+    </div>
+  </div>
+</div>
+
+<nav class="bnav">
+  <button class="nitem active" data-nav="home"><span class="nicon">🏠</span><span id="nav-h">首頁情報</span></button>
+  <button class="nitem" data-nav="fav"><span class="nicon">❤️</span><span id="nav-f">我的最愛</span></button>
+  <button class="nitem" data-nav="set"><span class="nicon">⚙️</span><span id="nav-s">設定</span></button>
+</nav>
+<script>
+const L = {
+  hk: { title:"生活著數・情報聚合", q:"搜尋商戶、活動、美食或關鍵字...", ref:"🔄 一鍵更新", c:{all:"全部情報",activity:"精選活動",food:"美食超市",deal:"生活購物",game:"電玩遊戲"}, d:{all:"全部地區","全港通用":"全港通用","九龍":"九龍區","港島":"港島區","新界":"新界區","線上":"線上平台"}, hA:"點擊標題或按鈕直達原網頁", hB:"手指向上輕推切換下一條", cnt:n=>`共 ${n} 條有效情報`, src:"來源：", exp:"有效至：", cp:"複製", ok:"已複製連結！", go:"查看原文 →", emp:"暫無符合條件的情報", empF:"未有收藏，點 ❤️ 即可加入（過期自動清除）", n:"🆕 今日最新", u:d=>`🔥 剩 ${d} 天`, nh:"首頁情報", nf:"我的最愛", ns:"設定" },
+  cn: { title:"生活优惠・情报聚合", q:"搜索商户、活动、美食或关键字...", ref:"🔄 一键更新", c:{all:"全部情报",activity:"精选活动",food:"美食超市",deal:"生活购物",game:"电玩游戏"}, d:{all:"全部地区","全港通用":"全港通用","九龍":"九龙区","港島":"港岛区","新界":"新界区","線上":"线上平台"}, hA:"点击标题或按钮直达原网页", hB:"手指向上轻推切换下一条", cnt:n=>`共 ${n} 条有效情报`, src:"来源：", exp:"有效至：", cp:"复制", ok:"已复制链接！", go:"查看原文 →", emp:"暂无符合条件的情报", empF:"未有收藏，点 ❤️ 即可加入（过期自动清除）", n:"🆕 今日最新", u:d=>`🔥 剩 ${d} 天`, nh:"首页情报", nf:"我的最爱", ns:"设置" },
+  en: { title:"Deals & Events Hub", q:"Search brands, events, food...", ref:"🔄 Refresh", c:{all:"All",activity:"Events",food:"Food",deal:"Shopping",game:"Gaming"}, d:{all:"All Areas","全港通用":"Territory-wide","九龍":"Kowloon","港島":"HK Island","新界":"New Territories","線上":"Online"}, hA:"Tap title or button to open", hB:"Swipe up for next deal", cnt:n=>`${n} active deals`, src:"Source: ", exp:"Valid until: ", cp:"Copy", ok:"Copied!", go:"Open →", emp:"No matching deals", empF:"No favorites yet. Tap ❤️ to save.", n:"🆕 New", u:d=>`🔥 ${d}d left`, nh:"Home", nf:"Favorites", ns:"Settings" }
+};
+const getC = n => { const m = document.cookie.match(new RegExp('(^| )' + n + '=([^;]+)')); return m ? decodeURIComponent(m[2]) : ''; };
+const setC = (n, v) => { document.cookie = n + '=' + encodeURIComponent(v) + ';path=/;max-age=315360000'; };
+let data = [], cat = 'all', dist = 'all', kw = '', navTab = 'home';
+let lang = localStorage.getItem('j_lang') || getC('j_lang') || 'hk';
+let mode = localStorage.getItem('j_mode') || getC('j_mode') || 'a';
+let user = localStorage.getItem('j_user') || getC('j_user') || 'Oscar';
+const getFavs = () => { try { return JSON.parse(localStorage.getItem('j_fav_' + user) || getC('j_fav_' + user) || '[]'); } catch { return []; } };
+const togFav = link => { let f = getFavs(); f = f.includes(link) ? f.filter(x => x !== link) : [link, ...f]; const s = JSON.stringify(f); localStorage.setItem('j_fav_' + user, s); setC('j_fav_' + user, s); render(); };
+const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt !== undefined) e.innerText = txt; return e; };
+function syncUI() {
+  const t = L[lang];
+  document.getElementById('t-title').innerText = t.title;
+  document.getElementById('q').placeholder = t.q;
+  document.getElementById('rbtn').innerText = t.ref;
+  document.getElementById('nav-h').innerText = t.nh;
+  document.getElementById('nav-f').innerText = t.nf;
+  document.getElementById('nav-s').innerText = t.ns;
+  document.getElementById('u-input').value = user;
+  document.querySelectorAll('#cats .btn').forEach(b => b.innerText = t.c[b.dataset.c]);
+  document.querySelectorAll('#dists .btn').forEach(b => b.innerText = t.d[b.dataset.d]);
+  document.querySelectorAll('#msw .sbtn').forEach(b => b.classList.toggle('active', b.dataset.m === mode));
+  document.querySelectorAll('#lsw .sbtn').forEach(b => b.classList.toggle('active', b.dataset.l === lang));
+  document.getElementById('hint').innerText = mode === 'b' ? t.hB : t.hA;
+  document.body.classList.toggle('in-b', mode === 'b' && navTab !== 'set');
+  document.getElementById('list').className = 'mode-' + mode;
+}
+
+async function load() {
+  syncUI();
+  try {
+    const res = await fetch('deals.json?t=' + Date.now());
+    data = await res.json();
+    const today = new Date().toISOString().split('T')[0];
+    const valid = new Set(data.filter(d => d.expire >= today && d.link).map(d => d.link));
+    const clean = JSON.stringify(getFavs().filter(l => valid.has(l)));
+    localStorage.setItem('j_fav_' + user, clean); setC('j_fav_' + user, clean);
+    render();
+  } catch { document.getElementById('list').innerHTML = '<div class="empty">載入失敗，請重新整理</div>'; }
+}
+
+function render() {
+  if (navTab === 'set') return;
+  const t = L[lang], today = new Date().toISOString().split('T')[0], ms = new Date(today).getTime();
+  const list = document.getElementById('list'), favs = getFavs();
+  const listData = data.filter(i => i.link && i.expire >= today && (navTab === 'fav' ? favs.includes(i.link) : (cat === 'all' || i.cat === cat)) && (dist === 'all' || i.dist === dist) && (!kw || (i.title + i.desc + (i.brand || '')).toLowerCase().includes(kw.toLowerCase())));
+  document.getElementById('cnt').innerText = t.cnt(listData.length);
+  list.innerHTML = '';
+  if (!listData.length) { list.appendChild(el('div', 'empty', navTab === 'fav' ? t.empF : t.emp)); return; }
+  listData.slice(0, 60).forEach(i => {
+    const liked = favs.includes(i.link), days = Math.ceil((new Date(i.expire).getTime() - ms) / 86400000);
+    if (mode === 'b') {
+      const c = el('div', 'rcard');
+      if (i.img) { const im = el('img', 'rbg'); im.src = i.img; c.appendChild(im); }
+      c.appendChild(el('div', 'rov'));
+      const cnt = el('div', 'rcnt'), bgs = el('div', 'tags');
+      bgs.append(el('span', 'tag', t.c[i.cat] || i.cat), el('span', 'tag b', i.brand || '精選'), el('span', 'tag b', t.d[i.dist] || i.dist));
+      if (i.added === today) bgs.appendChild(el('span', 'tag n', t.n));
+      if (days >= 0 && days <= 2) bgs.appendChild(el('span', 'tag u', t.u(days || 1)));
+      cnt.append(bgs, el('div', 'rtitle', i.title), el('div', 'rdesc', i.desc));
+      const a = el('a', 'rcta', t.go); a.href = i.link; a.target = '_blank'; cnt.appendChild(a);
+      const sd = el('div', 'rside');
+      const fb = el('button', 'ract'); fb.onclick = () => togFav(i.link); fb.append(el('div', liked ? 'rcir liked' : 'rcir', liked ? '❤️' : '🤍'), el('span', '', '收藏'));
+      const sb = el('button', 'ract'); sb.onclick = () => { navigator.clipboard.writeText(i.title + '\n' + i.link); alert(t.ok); }; sb.append(el('div', 'rcir', '🔗'), el('span', '', '分享'));
+      sd.append(fb, sb); c.append(cnt, sd); list.appendChild(c);
+    } else {
+      const c = el('div', 'card'), tr = el('div', 'trow'), tgs = el('div', 'tags');
+      tgs.append(el('span', 'tag', t.c[i.cat] || i.cat), el('span', 'tag b', i.brand || '精選'));
+      if (i.added === today) tgs.appendChild(el('span', 'tag n', t.n));
+      if (days >= 0 && days <= 2) tgs.appendChild(el('span', 'tag u', t.u(days || 1)));
+      tr.append(tgs, el('span', '', t.d[i.dist] || i.dist));
+      const tl = el('a', 'tlink'); tl.href = i.link; tl.target = '_blank'; tl.appendChild(el('h3', '', i.title + ' ↗'));
+      const fr = el('div', 'frow'), acts = el('div', 'acts');
+      const hb = el('button', liked ? 'hbtn liked' : 'hbtn', liked ? '❤️' : '🤍'); hb.onclick = () => togFav(i.link);
+      const cb = el('button', 'cbtn', t.cp); cb.onclick = () => { navigator.clipboard.writeText(i.title + '\n' + i.link); alert(t.ok); };
+      const gb = el('a', 'gbtn', t.go); gb.href = i.link; gb.target = '_blank';
       acts.append(hb, cb, gb); fr.append(el('span', 'src', t.exp + i.expire), acts);
       c.append(tr, tl, el('p', '', i.desc), el('div', 'src', t.src + (i.source || '情報站')), fr);
       list.appendChild(c);
     }
   });
 }
-
 document.querySelectorAll('.nitem').forEach(b => b.onclick = () => {
   document.querySelectorAll('.nitem').forEach(x => x.classList.remove('active')); b.classList.add('active');
-  navTab = b.dataset.nav;
-  const isSet = navTab === 'set';
+  navTab = b.dataset.nav; const isSet = navTab === 'set';
   document.getElementById('main-filters').style.display = isSet ? 'none' : 'block';
   document.getElementById('list').style.display = isSet ? 'none' : (mode === 'b' ? 'block' : 'flex');
   document.getElementById('settings-view').classList.toggle('show', isSet);
   syncUI(); render();
 });
-document.getElementById('u-save').onclick = () => { const v = document.getElementById('u-input').value.trim(); if (v) { user = v; localStorage.setItem('j_user', v); setCookie('j_user', v); alert('已永久儲存賬戶：' + v); load(); } };
-document.getElementById('msw').onclick = e => { if (!e.target.dataset.m) return; mode = e.target.dataset.m; localStorage.setItem('j_mode', mode); setCookie('j_mode', mode); syncUI(); render(); };
-document.getElementById('lsw').onclick = e => { if (!e.target.dataset.l) return; lang = e.target.dataset.l; localStorage.setItem('j_lang', lang); setCookie('j_lang', lang); syncUI(); render(); };
+document.getElementById('u-save').onclick = () => { const v = document.getElementById('u-input').value.trim(); if (v) { user = v; localStorage.setItem('j_user', v); setC('j_user', v); alert('已永久儲存賬戶：' + v); load(); } };
+document.getElementById('msw').onclick = e => { if (!e.target.dataset.m) return; mode = e.target.dataset.m; localStorage.setItem('j_mode', mode); setC('j_mode', mode); syncUI(); render(); };
+document.getElementById('lsw').onclick = e => { if (!e.target.dataset.l) return; lang = e.target.dataset.l; localStorage.setItem('j_lang', lang); setC('j_lang', lang); syncUI(); render(); };
 document.getElementById('rbtn').onclick = async () => {
   const b = document.getElementById('rbtn'); b.innerText = '⏳ 同步中...'; await load();
   try {
