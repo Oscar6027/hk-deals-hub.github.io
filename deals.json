@@ -2,6 +2,30 @@
   {
     "cat": "deal",
     "dist": "全港通用",
+    "brand": "JetsoToday",
+    "source": "JetsoToday 今日著數",
+    "title": "myTV SUPER 睇電視．贏電視！禮品總值超過$100 萬！人人有獎！",
+    "desc": "【免費】myTV SUPER 📺睇電視．贏電視！禮品總值超過$100 萬，人人有獎🎁！聖誕新年留喺屋企煲劇，仲可以贏埋 43 吋智能電視返屋企？myTV SUPER智能電視App及解碼器客戶只要簡單3步登記參加「myTV SUPER睇電視．",
+    "img": "",
+    "link": "https://www.jetsotoday.com/mytv-super-20270131/",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "activity",
+    "dist": "全港通用",
+    "brand": "港鐵",
+    "source": "JetsoToday 今日著數",
+    "title": "MTR Mobile免費賺分遊戲",
+    "desc": "登錄MTR Mobile，玩遊戲賺分",
+    "img": "",
+    "link": "https://www.jetsotoday.com/mtr-mobile-game-2027/",
+    "added": "2027-01-01",
+    "expire": "2027-01-31"
+  },
+  {
+    "cat": "deal",
+    "dist": "全港通用",
     "brand": "Klook",
     "source": "Klook 活動優惠",
     "title": "【私人專車接送】香港 – 深圳 六人座MPV - Klook",
