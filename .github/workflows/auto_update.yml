@@ -1,7 +1,7 @@
 name: Auto Update HK Deals
 on:
   schedule:
-    - cron: '0 0,12 * * *'
+    - cron: '0 0,5,10,15 * * *'
   workflow_dispatch:
 
 permissions:
@@ -24,6 +24,7 @@ jobs:
           git config user.name "AutoBot"
           git config user.email "bot@github.com"
           git add deals.json
-          git commit -m "Auto update deals every 12h" || exit 0
+          git commit -m "Auto update 4x daily" || exit 0
           git push
+
 
